@@ -2,6 +2,10 @@
 brand: "Particle docs"
 generated_at: "2026-12-20T04:28:26.081033+00:00"
 summary: "Particle docs are plain, practical technical guidance for people who build hardware. Most of the writing is conditional (\"If your device is blinking green…\"[^1]) or imperative (\"Put the Argon in DFU mode…\"[^3]). It names device states by LED colour, names models by part number, and says which hardware each statement covers. Small touches of warmth appear, but the writing is rarely promotional. Release notes are a separate, terse, engineer-to-engineer register."
+industry: "Connected hardware"
+type: "Docs and support"
+traits: ["Candid", "Procedural", "Technical"]
+levels: {"playful": 1, "warm": 3, "technical": 5, "promotional": 1}
 ---
 
 # Particle docs

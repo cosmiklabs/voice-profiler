@@ -2,6 +2,10 @@
 brand: "Fluke"
 generated_at: "2026-12-20T03:52:32.417780+00:00"
 summary: "Fluke sounds like an experienced field engineer who also sells the tools. It is practical and safety-first. Most of the copy teaches, and products appear as the right tool for a named task. The brand slogan is plain and steady. Headlines are sometimes wry, but the body copy is procedural, specific and calm. The sample has three surfaces: a homepage, one long application note and a safety article index. That is enough to judge editorial and teaser copy, but too little to judge product pages, transactional copy or UI."
+industry: "Tools and instruments"
+type: "Marketing"
+traits: ["Calm", "Plain-spoken", "Technical"]
+levels: {"playful": 2, "warm": 3, "technical": 4, "promotional": 3}
 ---
 
 # Fluke

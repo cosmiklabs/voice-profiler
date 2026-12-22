@@ -2,6 +2,10 @@
 brand: "Stripe docs"
 generated_at: "2026-12-20T04:31:22.630824+00:00"
 summary: "Stripe docs speak plainly and precisely to developers about integration work. The writing leads with what to do and states the condition, then the consequence. It is careful about uncertainty and keeps false inferences from forming. Release notes use a fixed formula of *Label: You can now… We also added…*. Promotion is low. The one exception is a short decorative passage about a release name. This guide is based on only three pages, and two of them are cut off."
+industry: "Software"
+type: "Docs and support"
+traits: ["Calm", "Precise", "Technical"]
+levels: {"playful": 1, "warm": 2, "technical": 5, "promotional": 1}
 ---
 
 # Stripe docs

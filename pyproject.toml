@@ -24,4 +24,4 @@ voice-profiler = "voice_profiler.cli:main"
 packages = ["voice_profiler"]
 
 [tool.setuptools.package-data]
-voice_profiler = ["library.css"]
+voice_profiler = ["assets/*"]

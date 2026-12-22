@@ -1,10 +1,14 @@
 ---
-brand: "framework"
+brand: "Framework"
 generated_at: "2026-12-20T03:50:26.590988+00:00"
 summary: "Framework writes like an engineering company with a mission. Its copy is confident, spec-literate and lightly irreverent. A short, punchy headline (often a pun or a reversal) sits above a dense deck of specifications, and the copy keeps returning to one idea: the device belongs to the reader, who can repair, upgrade and customize it. The sample is two pages: a promotional homepage and a mission-driven About page."
+industry: "Devices"
+type: "Marketing"
+traits: ["Playful", "Candid", "Technical"]
+levels: {"playful": 4, "warm": 3, "technical": 5, "promotional": 4}
 ---
 
-# framework
+# Framework
 
 Framework writes like an engineering company with a mission. Its copy is confident, spec-literate and lightly irreverent. A short, punchy headline (often a pun or a reversal) sits above a dense deck of specifications, and the copy keeps returning to one idea: the device belongs to the reader, who can repair, upgrade and customize it. The sample is two pages: a promotional homepage and a mission-driven About page.
 

@@ -13,6 +13,7 @@ COSMIK LABS, LLC holds the copyright in this repository's own material. Cosmik L
 This license grants no rights in material that belongs to others. In particular, it does not cover:
 
 - **quoted brand text.** The guides quote short passages from brands' public web pages, with a citation, so their claims can be checked. That text belongs to its owners. It is quoted here for commentary and is not licensed by this project.
+- **the Mona Sans font.** `voice_profiler/assets/mona-sans.woff2` belongs to its authors and is used under the SIL Open Font License 1.1, in [mona-sans-license.txt](voice_profiler/assets/mona-sans-license.txt).
 - **brand names, logos and trademarks.** Names such as Apple, Nike and Stripe identify the brands that a guide describes. They belong to their owners and are used here only to name those brands. Using them does not mean any brand endorses this project, or is connected to it.
 - **the Cosmik names and marks.** These are covered by the brand policy at <https://github.com/cosmiklabs/brand/blob/main/LICENSE.md>.
 

@@ -2,6 +2,10 @@
 brand: "Fluke support"
 generated_at: "2026-12-20T04:23:33.241039+00:00"
 summary: "Fluke support copy is plain, procedural and written for someone with a tool in hand. It names the model, states the symptom or goal, gives checks and steps, flags the risk of losing data or damaging hardware, and ends by escalating to the Service Center or tech support. It is not very promotional. Short marketing phrases appear on the firmware and FAQ pages but are not the norm. This guide is based on four pages: two knowledge-base articles, one firmware download page and one FAQ hub. That is a thin sample."
+industry: "Tools and instruments"
+type: "Docs and support"
+traits: ["Calm", "Plain-spoken", "Procedural"]
+levels: {"playful": 1, "warm": 1, "technical": 4, "promotional": 1}
 ---
 
 # Fluke support

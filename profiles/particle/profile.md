@@ -2,6 +2,10 @@
 brand: "Particle"
 generated_at: "2026-12-20T03:54:18.155890+00:00"
 summary: "Particle writes as an experienced infrastructure partner talking to engineers. A short, sometimes wry headline names a pain point. A one- or two-sentence deck follows, then dense, technically specific feature lists. Almost every feature is turned into \"so you can focus on building.\"[^4] The register drops the wit on security and compliance topics. The sample is four marketing web pages, so it tells you little about docs, UI or support writing."
+industry: "Connected hardware"
+type: "Marketing"
+traits: ["Confident", "Playful", "Technical"]
+levels: {"playful": 3, "warm": 3, "technical": 5, "promotional": 5}
 ---
 
 # Particle

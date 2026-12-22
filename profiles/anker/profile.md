@@ -2,6 +2,10 @@
 brand: "Anker"
 generated_at: "2026-12-20T18:41:29.505170+00:00"
 summary: "Based on one scraped About page, Anker sounds confident, spec-driven and openly superlative. It leans on trademarked technology names, numbers and *first/leading* claims. Headlines are short Title Case phrases, the only call to action is a bare \"Learn More\"[^1], and nearly all copy is noun phrases or fragments with the subject left out. The sample is thin and heavily promotional, so treat this guide as a sketch of corporate and marketing voice, not a full system."
+industry: "Devices"
+type: "Marketing"
+traits: ["Confident", "Technical", "Punchy"]
+levels: {"playful": 2, "warm": 2, "technical": 4, "promotional": 5}
 ---
 
 # Anker

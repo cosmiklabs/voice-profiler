@@ -2,6 +2,10 @@
 brand: "The North Face"
 generated_at: "2026-12-20T03:38:01.288230+00:00"
 summary: "The voice is compact, confident and centered on exploration. It works in three registers. Holiday retail copy is brisk and playful. Brand and mission copy is lofty, with \"beyond the map\"[^2] language. Technology copy is declarative and turns each feature into a result for \"you\"[^3]. Short fragments and periods carry most of the copy. Promotional terms use exact numbers. The sample is small: three pages captured during one holiday season."
+industry: "Retail"
+type: "Marketing"
+traits: ["Aspirational", "Confident", "Punchy"]
+levels: {"playful": 3, "warm": 3, "technical": 3, "promotional": 4}
 ---
 
 # The North Face

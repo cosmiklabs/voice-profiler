@@ -2,6 +2,10 @@
 brand: "Apple support"
 generated_at: "2026-12-20T04:22:13.190276+00:00"
 summary: "Plain, calm and procedural. Apple support writes short imperative steps, branches with if/then logic, and states limits honestly without apologising. Promotional language appears only in release notes, where each feature is tied to something the reader can now do. Safety warnings switch to a strict regulatory register."
+industry: "Devices"
+type: "Docs and support"
+traits: ["Calm", "Plain-spoken", "Procedural"]
+levels: {"playful": 1, "warm": 2, "technical": 4, "promotional": 1}
 ---
 
 # Apple support

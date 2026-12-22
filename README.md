@@ -1,12 +1,12 @@
 # voice-profiler
 
-Turn a brand's public web pages into a practical guide to how it writes, then browse, search and copy the guides from a static site.
+Turn a brand's public web pages into a practical guide to how it writes, then search, filter, compare and copy the guides on a static site.
 
 **[Browse the library →](https://cosmiklabs.github.io/voice-profiler/)**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="screenshots/library-dark.png">
-  <img alt="The voice library: a search box above cards for Airbnb, Anker, Apple and other brands, each with a short quote and a summary" src="screenshots/library-light.png">
+  <img alt="The voice library: a search box, sorting and filters beside cards for Airbnb, Anker, Apple and other brands. Each card has a short cited quote and four levels, such as playful and technical" src="screenshots/library-light.png">
 </picture>
 
 Each guide covers the audience, sentence rhythm, vocabulary, tone, and rules for writing in that style. Every quote links to its source page and shows the date it was read. Each guide also has worked examples written for illustration. Paste one into a prompt when you want a writing assistant to work in a particular register.
@@ -20,6 +20,10 @@ Each guide covers the audience, sentence rhythm, vocabulary, tone, and rules for
 2. **Analyze.** It sends the page text to Claude through the [Claude Code](https://code.claude.com/docs/en/setup) CLI, using your own Claude subscription. Claude writes the guide in its own words and quotes only where the exact wording matters.
 3. **Cite and check.** It adds the source page to each quote, then checks the whole guide. A guide that breaks the rules below goes back to Claude once. If it still breaks them, it is not saved to `profiles/`.
 4. **Publish.** It builds a static HTML library in `dist/` that works offline.
+
+## Labels
+
+Each guide has labels at the top of `profile.md`, which the library uses to filter and sort: an industry, a type (marketing, or docs and support), two or three traits, and levels from 1 to 5 for playful, warm, technical and promotional. Claude picks them from the lists in `voice_profiler/labels.py`. They are judgments about a small sample, not measurements, so change any that look wrong.
 
 The page text stays in `.local/`, which Git ignores, until you refresh that guide or delete it. Only the guide, source URLs, date and model name are meant to be shared.
 
@@ -76,6 +80,7 @@ Without `--urls`, it starts at `https://www.<brand>.com` and follows a few "abou
 | `profiles/<brand>/sources.json` | Source URLs, date and model |
 | `prompts/create-profile.md` | Instructions given to Claude |
 | `voice_profiler/` | Crawler, Claude call, citation checks and site builder |
+| `voice_profiler/assets/` | The site's stylesheet, script, icon and font |
 | `.local/` | Page text and rejected drafts, on your machine only |
 | `dist/` | The built site, not committed |
 
@@ -95,4 +100,4 @@ Bug reports and small fixes are welcome. Please keep copied page text out of iss
 
 ## License
 
-Our code and writing are under the [MIT License](LICENSE.md), copyright 2026 COSMIK LABS, LLC. The license does not cover the brands' quoted text, names or trademarks, which belong to their owners.
+Our code and writing are under the [MIT License](LICENSE.md), copyright 2026 COSMIK LABS, LLC. The Mona Sans font is under the [SIL Open Font License](voice_profiler/assets/mona-sans-license.txt). Neither license covers the brands' quoted text, names or trademarks, which belong to their owners.

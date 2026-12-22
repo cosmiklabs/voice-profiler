@@ -62,6 +62,11 @@ class GenerateTest(unittest.TestCase):
         self.assertIn("no valid citation", second["problems_to_fix"][0])
         self.assertEqual(check(self.root)[0], [])
 
+    def test_a_new_guide_must_have_labels(self):
+        with self.assertRaisesRegex(ValueError, "labels"):
+            self.generate({key: value for key, value in GOOD.items() if key != "levels"})
+        self.assertFalse(self.guide.exists())
+
     def test_a_guide_that_still_breaks_the_rules_is_never_saved(self):
         self.generate(GOOD)
         saved = self.guide.read_text(), source_text_path(self.root, "example-studio").read_text()

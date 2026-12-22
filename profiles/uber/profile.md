@@ -2,6 +2,10 @@
 brand: "Uber"
 generated_at: "2026-12-20T03:31:25.032831+00:00"
 summary: "The sample is a single US English safety page. It is calm, reassuring and plain-spoken, and it speaks to riders as \"you.\"[^1] Each section opens with a short headline stated as a claim, then a body that explains how the feature works and ends on what it means for the reader. Claims about outcomes are hedged with words like \"help\"[^1] and \"can.\"[^1] The page shifts into a careful legal register for footnotes, compliance details and disclaimers. The evidence comes from one page on one topic, so treat this guide as a safety and trust voice, not Uber's whole voice."
+industry: "Travel and transport"
+type: "Marketing"
+traits: ["Calm", "Plain-spoken", "Reassuring"]
+levels: {"playful": 1, "warm": 5, "technical": 1, "promotional": 3}
 ---
 
 # Uber

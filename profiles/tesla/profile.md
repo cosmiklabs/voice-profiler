@@ -1,10 +1,14 @@
 ---
-brand: "Tesla (developer surfaces only: Fleet API landing/pricing page and a getting-started doc)"
+brand: "Tesla developer"
 generated_at: "2026-12-20T03:33:12.785247+00:00"
 summary: "Plain, procedural developer prose. Short labels and imperative steps carry most of the copy, and the brand never refers to itself as *we.* The pricing page allows a little promotion (\"Experience,\"[^1] \"flexible model\"[^1]). The docs page drops it and reads as numbered instructions with \"Note:\"[^2] warnings. Write so a developer can act on the copy right away. Name each feature, state what it does, and give the cost or the next step."
+industry: "Travel and transport"
+type: "Docs and support"
+traits: ["Precise", "Procedural", "Technical"]
+levels: {"playful": 1, "warm": 1, "technical": 5, "promotional": 2}
 ---
 
-# Tesla (developer surfaces only: Fleet API landing/pricing page and a getting-started doc)
+# Tesla developer
 
 Plain, procedural developer prose. Short labels and imperative steps carry most of the copy, and the brand never refers to itself as *we.* The pricing page allows a little promotion ("Experience,"[^1] "flexible model"[^1]). The docs page drops it and reads as numbered instructions with "Note:"[^2] warnings. Write so a developer can act on the copy right away. Name each feature, state what it does, and give the cost or the next step.
 

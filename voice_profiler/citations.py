@@ -7,6 +7,8 @@ from datetime import datetime, timezone
 import json
 import re
 
+from .labels import label_problems
+
 MAX_QUOTE = 40    # words in one quotation
 MAX_SHARE = .25   # quoted words as a share of the guide
 COPIED_RUN = 8    # consecutive source words that count as copying when they are not quoted
@@ -92,7 +94,7 @@ def problems(text, record, pages=None):
         ending = sources_section(record)
     except (TypeError, ValueError):
         return ["the front matter or the timestamp cannot be read"]
-    found = []
+    found = label_problems(meta)
     urls = record["urls"]
     if meta.get("generated_at") != record["generated_at"]:
         found.append("the guide and sources.json have different timestamps")

@@ -2,6 +2,10 @@
 brand: "Blues docs"
 generated_at: "2026-12-20T04:26:51.340255+00:00"
 summary: "Blues docs read like a precise engineer showing a peer how to do something. The writing is plain, uses second person, and is full of specifics: request names, thresholds, durations and firmware versions. Explanations of why something works the way it does usually follow the instruction. Tutorials are a little warmer. Troubleshooting and explainer pages are conditional and diagnostic. Release notes are clipped past-tense fragments. There is almost no promotional language. When it appears, it is mostly a short positioning line at the start of a tutorial."
+industry: "Connected hardware"
+type: "Docs and support"
+traits: ["Calm", "Precise", "Technical"]
+levels: {"playful": 1, "warm": 3, "technical": 5, "promotional": 1}
 ---
 
 # Blues docs

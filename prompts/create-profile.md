@@ -36,6 +36,11 @@ Describe reusable structures such as headline plus deck, the sequence of ideas, 
 opening leads to an action, and the role of punctuation or silence. Connect observations
 to examples. Mark inference as inference, especially when applying campaign copy to UI.
 
+Label the guide for the library. Choose the brand's industry, whether the pages are mostly
+marketing or mostly docs and support, and the two or three traits a reader would notice
+first. Rate how playful, warm, technical and promotional the sample is, from 1 (barely)
+to 5 (strongly). Judge only these pages, and keep the labels consistent with the guide.
+
 Provide 2–4 original worked examples in a separate field. For each, give a specific
 brief with the facts the writer may use, actual finished copy, and a short rationale
 tying an editorial choice to observed evidence. Vary the situation or register across

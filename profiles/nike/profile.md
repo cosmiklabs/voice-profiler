@@ -2,6 +2,10 @@
 brand: "Nike"
 generated_at: "2026-12-20T03:11:27.323216+00:00"
 summary: "Short, punchy retail copy: a capitalized headline (shown in caps in this sample), then one or two short lines that name the product and send the reader into a season, sport or goal. The voice moves between playful, hype, motivational and spec-sheet registers, but it stays brief and confident and mostly speaks in imperatives. The evidence is one heavily promotional homepage scrape."
+industry: "Retail"
+type: "Marketing"
+traits: ["Confident", "Playful", "Punchy"]
+levels: {"playful": 5, "warm": 3, "technical": 1, "promotional": 5}
 ---
 
 # Nike

@@ -2,6 +2,10 @@
 brand: "Blues"
 generated_at: "2026-12-20T03:48:50.810317+00:00"
 summary: "Blues writes confident, plain-spoken B2B marketing for people who build connected hardware. The core promise is that Blues removes complexity. Copy pairs short imperative headlines with lists of concrete features, then turns those features into outcomes for the reader's business. The voice is energetic and helpful, with occasional playful lines. It gets most specific and least promotional in FAQ answers."
+industry: "Connected hardware"
+type: "Marketing"
+traits: ["Confident", "Plain-spoken", "Playful"]
+levels: {"playful": 3, "warm": 4, "technical": 4, "promotional": 5}
 ---
 
 # Blues
