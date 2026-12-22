@@ -2,6 +2,10 @@
 brand: "Airbnb"
 generated_at: "2026-12-20T03:30:03.148939+00:00"
 summary: "Airbnb talks to prospective hosts in short, warm, second-person lines that make an offer, then reassure. In company history it switches to plain third-person chronicle, with occasional celebratory claims at launches. Hosts are cast as the people who make the brand. This sample is thin: two scraped pages, mostly headings, with no booking flow, email or help-centre body copy."
+industry: "Travel and transport"
+type: "Marketing"
+traits: ["Warm", "Reassuring"]
+levels: {"playful": 2, "warm": 5, "technical": 1, "promotional": 4}
 ---
 
 # Airbnb

@@ -2,6 +2,10 @@
 brand: "Framework guides"
 generated_at: "2026-12-20T04:29:56.527574+00:00"
 summary: "Framework's guides read like a careful technician talking to a capable owner. The copy is mostly plain imperatives and almost never promotional. Each instruction names the exact part and tool. Warnings come with the reason behind them, and the copy tells the reader what they will see, hear or feel when a step is going right or wrong. The release notes keep the same plainness but switch to a corporate \"we\"[^1] that states limits openly."
+industry: "Devices"
+type: "Docs and support"
+traits: ["Calm", "Precise", "Procedural"]
+levels: {"playful": 1, "warm": 2, "technical": 4, "promotional": 1}
 ---
 
 # Framework guides

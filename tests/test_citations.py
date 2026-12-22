@@ -15,9 +15,14 @@ PAGES = {
 RECORD = {"generated_at": "2026-12-20T03:25:49+00:00", "model": "opus", "urls": [URL, SHOP]}
 
 
+LABELS = {"industry": "Retail", "type": "Marketing", "traits": ["Warm", "Plain-spoken"],
+          "levels": {"playful": 2, "warm": 4, "technical": 1, "promotional": 3}}
+
+
 def draft(**changes):
     return {
         "brand": "Example Studio",
+        **LABELS,
         "summary": "Plain, warm and brief.",
         **{key: f"This part of the guide describes {key} at some length, in words of its own." for key in SECTIONS},
         "excerpts": [{"text": "small tools for careful people", "url": URL, "reading": "Short and specific."}],
@@ -75,6 +80,10 @@ class CitationTest(unittest.TestCase):
                    record={**RECORD, "generated_at": "2026-11-20T03:25:49+00:00", "urls": [URL]})
         self.check("sources and date", edit=lambda text: text.replace("read on 20 December", "read on 21 December"))
         self.check("must hold only", record={**RECORD, "processed_text": "copied"})
+
+    def test_labels_must_come_from_the_known_lists(self):
+        self.check("industry", industry="Bakery")
+        self.check("levels", levels={**LABELS["levels"], "warm": 6})
 
     def test_quotations_must_stay_a_small_part_of_the_guide(self):
         self.check("of the guide", tone=' and '.join(['"We make small tools for careful people"'] * 20))

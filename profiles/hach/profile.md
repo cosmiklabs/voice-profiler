@@ -2,6 +2,10 @@
 brand: "Hach"
 generated_at: "2026-12-20T03:44:24.107988+00:00"
 summary: "Hach writes as a long-established water quality expert speaking to working professionals. Product copy is short and confident, and it ties each instrument to compliance, simplicity and reliability. Corporate copy is mission-led and uses water metaphors. The voice is warm but businesslike, with plenty of claims and few figures. The sample is thin: two distinct pages, because the second about-us URL is an exact duplicate."
+industry: "Tools and instruments"
+type: "Marketing"
+traits: ["Confident", "Warm", "Aspirational"]
+levels: {"playful": 2, "warm": 3, "technical": 3, "promotional": 5}
 ---
 
 # Hach

@@ -2,6 +2,10 @@
 brand: "Stripe"
 generated_at: "2026-12-20T03:27:15.606763+00:00"
 summary: "The sample is confident, outcome-led B2B product marketing. Headlines open with an imperative verb. A mechanism follows, then a number, then a named customer. Sentences are compact and full of technical terms the writer doesn't explain. Em dashes carry qualifiers such as \"no code required\"[^1]. Almost every feature ends in a revenue, conversion, cost or time result. The sample is highly promotional and comes from only two product marketing pages."
+industry: "Software"
+type: "Marketing"
+traits: ["Confident", "Precise", "Technical"]
+levels: {"playful": 1, "warm": 2, "technical": 4, "promotional": 5}
 ---
 
 # Stripe

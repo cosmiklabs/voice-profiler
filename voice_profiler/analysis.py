@@ -3,6 +3,7 @@ import subprocess
 import tempfile
 
 from .citations import cite, problems, sources_section
+from .labels import INDUSTRIES, LABELS, LEVELS, TRAITS, TYPES, label_problems
 
 SECTIONS = {
     "audience": "Audience and relationship to the reader",
@@ -29,6 +30,10 @@ def record(properties):
 STRING = {"type": "string", "minLength": 1}
 SCHEMA = record({
     **dict.fromkeys(("brand", "summary", *SECTIONS), STRING),
+    "industry": {"enum": list(INDUSTRIES)},
+    "type": {"enum": list(TYPES)},
+    "traits": {"type": "array", "minItems": 2, "maxItems": 3, "items": {"enum": list(TRAITS)}},
+    "levels": record(dict.fromkeys(LEVELS, {"type": "integer", "minimum": 1, "maximum": 5})),
     "excerpts": {"type": "array", "minItems": 3, "maxItems": 6,
                  "items": record({"text": STRING, "url": STRING, "reading": STRING})},
     "worked_examples": {"type": "array", "minItems": 2, "maxItems": 4,
@@ -68,6 +73,8 @@ def analyze(brand, pages, model, prompt_path, correction=None):
     if not isinstance(data, dict) or any(not isinstance(data.get(k), str) or not data[k].strip()
                                          for k in ("brand", "summary", *SECTIONS)):
         raise ValueError("Claude returned an incomplete profile. Retry generation.")
+    if any(key not in data for key in LABELS) or label_problems(data):
+        raise ValueError("Claude returned incomplete library labels. Retry generation.")
     excerpts = data.get("excerpts")
     if not isinstance(excerpts, list) or not 3 <= len(excerpts) <= 6:
         raise ValueError("Expected 3–6 illustrative excerpts.")
@@ -84,7 +91,8 @@ def analyze(brand, pages, model, prompt_path, correction=None):
 def markdown(data, record, pages):
     """Write the guide, with a citation on every quotation that matches a source page."""
     summary = cite(data["summary"], pages)
-    fields = {"brand": data["brand"], "generated_at": record["generated_at"], "summary": summary}
+    fields = {"brand": data["brand"], "generated_at": record["generated_at"], "summary": summary,
+              **{key: data[key] for key in LABELS if key in data}}
     front = "\n".join(k + ": " + json.dumps(v, ensure_ascii=False) for k, v in fields.items())
     sections = [f"# {data['brand']}", summary]
     for key, heading in SECTIONS.items():

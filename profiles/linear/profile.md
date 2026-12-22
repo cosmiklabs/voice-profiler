@@ -2,6 +2,10 @@
 brand: "Linear"
 generated_at: "2026-12-20T03:24:05.201791+00:00"
 summary: "Linear writes in short, flat statements for people who build software. It names a capability, then says in one line what the reader gets from it. The tone is confident and unexcited: periods instead of exclamation marks, verbs like plan, build, review and steer, and repeated nouns such as work, context and clear. The Method page moves into a more opinionated, manifesto register. This guide rests on two pages, and one of them is truncated."
+industry: "Software"
+type: "Marketing"
+traits: ["Confident", "Calm", "Punchy"]
+levels: {"playful": 2, "warm": 2, "technical": 4, "promotional": 4}
 ---
 
 # Linear

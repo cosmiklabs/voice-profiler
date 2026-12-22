@@ -2,6 +2,10 @@
 brand: "Apple"
 generated_at: "2026-12-20T03:25:49.306095+00:00"
 summary: "Confident, high-gloss product marketing in second person. The usual pattern is a short, playful headline (often two fragments or a pun), then a denser body that names a feature, says how it works, and ends on a concrete everyday result, usually introduced by \"so\"[^1] or \"so you can\"[^1]. Claims are specific and carry footnote numbers. The tone stays upbeat but becomes plainer and more careful around health, privacy and switching to Mac. Evidence: two US product pages only."
+industry: "Devices"
+type: "Marketing"
+traits: ["Confident", "Playful", "Precise"]
+levels: {"playful": 4, "warm": 3, "technical": 4, "promotional": 5}
 ---
 
 # Apple

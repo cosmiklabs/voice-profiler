@@ -2,6 +2,10 @@
 brand: "Target"
 generated_at: "2026-12-20T18:19:47.529283+00:00"
 summary: "Target sounds bright, brief and neighborly. Retail copy uses short noun-phrase headlines, then an imperative deck that ends in a concrete action, price or date. Corporate copy switches to a warm, first-person-plural voice built around one repeated purpose line: helping all families \"discover the joy of everyday life.\"[^2] The sample is three pages and heavily holiday-promotional, so treat the seasonal flourishes as campaign language rather than core voice."
+industry: "Retail"
+type: "Marketing"
+traits: ["Playful", "Punchy", "Warm"]
+levels: {"playful": 4, "warm": 5, "technical": 1, "promotional": 5}
 ---
 
 # Target

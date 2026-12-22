@@ -2,6 +2,10 @@
 brand: "Notion"
 generated_at: "2026-12-20T03:28:42.342257+00:00"
 summary: "Notion's product pages are brisk, practical and lightly playful. They speak directly to working teams. Short imperative headlines name a job, and one-line descriptions name a concrete feature and often add a \"so\"[^2] clause about the result. Wit is rare and quick: one pun or plain-spoken aside per section at most. The sample is promotional marketing copy, so tone it down for UI, documentation or support writing."
+industry: "Software"
+type: "Marketing"
+traits: ["Confident", "Plain-spoken", "Playful"]
+levels: {"playful": 3, "warm": 4, "technical": 2, "promotional": 4}
 ---
 
 # Notion

@@ -2,6 +2,10 @@
 brand: "Milwaukee Tool"
 generated_at: "2026-12-20T03:45:50.773155+00:00"
 summary: "Milwaukee Tool writes like a jobsite spec sheet with a sales pitch on top. Short, punchy claims lead. Numbers back them up: runtime, output per charge, torque, capacity. The main argument is replacement: cordless battery tools take the place of gas, cords, hoses and generators. The voice is confident, technical and heavy on trademarks. Superlatives are common, but it never gets cute or chatty."
+industry: "Tools and instruments"
+type: "Marketing"
+traits: ["Confident", "Punchy", "Technical"]
+levels: {"playful": 2, "warm": 1, "technical": 4, "promotional": 5}
 ---
 
 # Milwaukee Tool

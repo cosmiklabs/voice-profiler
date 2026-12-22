@@ -2,6 +2,10 @@
 brand: "Ubiquiti help"
 generated_at: "2026-12-20T04:25:09.778893+00:00"
 summary: "Plain, procedural support writing for people who run their own networks. Instructions come first. Copy branches on observable conditions (\"If…\"[^1]), names exact values (ports, IPs, menu paths), and steps up from the simplest fix to \"As a last resort.\"[^2] It sells almost nothing. Where it reassures the reader, it does so by naming the work they can skip."
+industry: "Devices"
+type: "Docs and support"
+traits: ["Calm", "Precise", "Procedural"]
+levels: {"playful": 1, "warm": 2, "technical": 5, "promotional": 1}
 ---
 
 # Ubiquiti help
