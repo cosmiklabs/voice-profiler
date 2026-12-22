@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voice-profiler"
+version = "0.1.0"
+description = "Turn a brand's public web pages into a guide to how it writes."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE.md"]
+authors = [{name = "COSMIK LABS, LLC"}]
+requires-python = ">=3.10"
+dependencies = ["beautifulsoup4>=4.12,<5", "requests>=2.32,<3", "Protego>=0.4,<1"]
+
+[project.urls]
+Homepage = "https://cosmiklabs.github.io/voice-profiler/"
+Repository = "https://github.com/cosmiklabs/voice-profiler"
+
+[project.scripts]
+voice-profiler = "voice_profiler.cli:main"
+
+[tool.setuptools]
+packages = ["voice_profiler"]
+
+[tool.setuptools.package-data]
+voice_profiler = ["library.css"]

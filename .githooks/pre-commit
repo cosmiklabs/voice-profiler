@@ -1,0 +1,11 @@
+#!/bin/sh
+# Check the guides being committed, not the working copies. `make setup` turns this on.
+set -e
+staged=$(mktemp -d)
+trap 'rm -rf "$staged"' EXIT
+git checkout-index --all --prefix="$staged/"
+if [ -e "$staged/.local" ]; then
+  echo "Copied page text is staged. Run: git rm -r --cached .local" >&2
+  exit 1
+fi
+.venv/bin/voice-profiler check "$staged"

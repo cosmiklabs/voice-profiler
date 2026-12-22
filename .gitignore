@@ -1,0 +1,14 @@
+# Full text copied from brand pages. Kept on this machine only; never commit it.
+.local/
+
+# Python
+.venv/
+__pycache__/
+*.egg-info/
+build/
+
+# Generated site (built by `voice-profiler build`, published by GitHub Pages)
+dist/
+
+.voice-profiler.lock
+.DS_Store
