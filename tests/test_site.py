@@ -77,7 +77,8 @@ class BuildTest(unittest.TestCase):
         script = (self.root / "dist" / "guides.js").read_text()
         data = json.loads(script.removeprefix("window.LIBRARY = ").rstrip(";\n"))
         self.assertEqual([guide["slug"] for guide in data["guides"]], ["example-studio"])
-        self.assertIn('"small tools"[^1]', data["guides"][0]["body"])
+        text = (self.root / "dist" / "text.js").read_text().removeprefix("window.LIBRARY.text = ").rstrip(";\n")
+        self.assertIn('"small tools"[^1]', json.loads(text)["example-studio"])
 
 
 class ReadingTest(unittest.TestCase):

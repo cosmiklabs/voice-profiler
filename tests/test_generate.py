@@ -10,6 +10,7 @@ from unittest.mock import patch
 from bs4 import BeautifulSoup
 
 from voice_profiler import cli
+from voice_profiler.analysis import UsageLimit, claude
 from voice_profiler.citations import check, source_text_path
 from voice_profiler.scrape import outline
 from tests.test_citations import PAGES, URL, draft
@@ -43,7 +44,7 @@ class GenerateTest(unittest.TestCase):
             sent.append(json.loads(prompt.split("\n", 1)[1]))
             return {"structured_output": next(replies)}
 
-        args = Namespace(brand="Example Studio", urls=[URL], force=True, model="opus", no_build=True)
+        args = Namespace(brand="Example Studio", urls=[URL], force=True, model="opus", effort="high", no_build=True)
         with patch.object(cli, "ROOT", self.root), patch.object(cli, "collect", return_value=PAGES), \
                 patch("voice_profiler.analysis.claude", claude), \
                 redirect_stdout(StringIO()), redirect_stderr(StringIO()):
@@ -91,3 +92,56 @@ class OutlineTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class BatchTest(unittest.TestCase):
+    def setUp(self):
+        directory = tempfile.TemporaryDirectory()
+        self.addCleanup(directory.cleanup)
+        self.root = Path(directory.name)
+        (self.root / "profiles").mkdir()
+        self.list = self.root / "brands.txt"
+        self.list.write_text("# Studios\nOne | https://one.example/\nTwo | https://two.example/\n"
+                             "Three | https://three.example/\n")
+
+    def batch(self, write_guide, collect=lambda urls, discover: PAGES):
+        args = Namespace(file=self.list, jobs=1, read_only=False, model="opus", effort="high")
+        with patch.object(cli, "ROOT", self.root), patch.object(cli, "collect", collect), \
+                patch.object(cli, "write_guide", write_guide), patch.object(cli, "build"), \
+                patch.object(cli, "MINIMUM", 0), \
+                redirect_stdout(StringIO()), redirect_stderr(StringIO()):
+            cli.batch(args)
+        return {path.name for path in (self.root / "profiles").iterdir()}
+
+    def test_one_failure_does_not_stop_the_rest(self):
+        def collect(urls, discover):
+            if urls == ["https://one.example/"]:
+                raise ValueError("Too little readable copy.")
+            return PAGES
+
+        saved = self.batch(lambda brand, *_: ("guide", ["a problem"] if brand == "Two" else []), collect)
+        self.assertEqual(saved, {"three"})
+
+    def test_a_usage_limit_stops_the_batch_and_the_next_run_continues(self):
+        def limited(brand, *_):
+            if brand == "Two":
+                raise UsageLimit("Limit reached.")
+            return "guide", []
+
+        self.assertEqual(self.batch(limited), {"one"})
+
+        def unread(urls, discover):
+            raise AssertionError("The saved page text should be reused.")
+
+        self.assertEqual(self.batch(lambda *_: ("guide", []), unread), {"one", "two", "three"})
+
+    def test_paid_extra_usage_counts_as_the_limit(self):
+        event = {"type": "rate_limit_event", "rate_limit_info": {"status": "allowed", "isUsingOverage": True}}
+        with patch("subprocess.run", return_value=Namespace(stdout=json.dumps(event), stderr="", returncode=0)):
+            with self.assertRaises(UsageLimit):
+                claude(["-p", "--output-format", "stream-json"], self.root)
+
+    def test_a_brand_cannot_be_listed_twice(self):
+        self.list.write_text("One | https://one.example/\nONE | https://one.example/\n")
+        with self.assertRaisesRegex(ValueError, "twice"):
+            cli.read_list(self.list)

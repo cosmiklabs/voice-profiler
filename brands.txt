@@ -1,0 +1,515 @@
+# Brands for `voice-profiler batch`: a name, then the pages to start from.
+
+# Devices and consumer electronics
+Samsung | https://www.samsung.com/us/ https://www.samsung.com/us/about-us/our-business/
+Sony | https://www.sony.com/en/ https://www.sony.com/en/SonyInfo/CorporateInfo/
+Google | https://about.google/ https://about.google/company-info/ https://about.google/philosophy/ https://blog.google/
+Microsoft | https://www.microsoft.com/en-us/ https://www.microsoft.com/en-us/about
+Dell | https://www.dell.com/en-us https://www.dell.com/en-us/lp/dt/who-we-are
+HP | https://www.hp.com/us-en/home.html https://www.hp.com/us-en/hp-information.html
+Lenovo | https://www.lenovo.com/us/en/ https://www.lenovo.com/us/en/about/
+LG | https://www.lg.com/us/ https://www.lg.com/global/our-brand/brand-story/
+Bose | https://www.bose.com/ https://www.bose.com/about-us
+Sonos | https://www.sonos.com/en-us/home https://www.sonos.com/en-us/who-we-are https://www.sonos.com/en-us/shop/era-100
+Garmin | https://www.garmin.com/en-US/blog/ https://careers.garmin.com/ https://www.garmin.com/en-US/aboutGarmin/
+GoPro | https://gopro.com/en/us/ https://gopro.com/en/us/about-us
+Logitech | https://www.logitech.com/en-us https://www.logitech.com/en-us/about.html
+Razer | https://www.razer.com/ https://www.razer.com/about-razer
+Canon | https://www.usa.canon.com/ https://www.usa.canon.com/about-us
+Nikon | https://www.nikonusa.com/ https://www.nikon.com/company/
+Fujifilm | https://www.fujifilm-x.com/en-us/ https://www.fujifilm-x.com/en-us/about/ https://instax.com/ https://www.fujifilm.com/us/en/about/region
+Leica | https://leica-camera.com/en-US https://leica-camera.com/en-US/world-of-leica
+Polaroid | https://www.polaroid.com/en_us https://www.polaroid.com/en_us/pages/about-us
+DJI | https://www.dji.com/ https://www.dji.com/company
+Oura | https://ouraring.com/ https://ouraring.com/about-us
+Whoop | https://www.whoop.com/us/en/ https://www.whoop.com/us/en/about/
+Teenage Engineering | https://teenage.engineering/products/op-1 https://teenage.engineering/products/tp-7 https://teenage.engineering/products/ob-4 https://teenage.engineering/designs
+Nothing | https://us.nothing.tech/ https://nothing.tech/pages/about
+Bang & Olufsen | https://www.bang-olufsen.com/en/us https://www.bang-olufsen.com/en/us/story
+Sennheiser | https://www.sennheiser.com/en-us/about https://www.sennheiser.com/en-us/company https://newsroom.sennheiser.com/
+JBL | https://www.jbl.com/ https://www.jbl.com/about-us.html
+Beats | https://www.beatsbydre.com/ https://www.beatsbydre.com/company/aboutus
+Intel | https://www.intel.com/content/www/us/en/homepage.html https://www.intel.com/content/www/us/en/company-overview/company-overview.html
+AMD | https://www.amd.com/en.html https://www.amd.com/en/corporate.html
+NVIDIA | https://www.nvidia.com/en-us/ https://www.nvidia.com/en-us/about-nvidia/
+Qualcomm | https://www.qualcomm.com/news/onq https://www.qualcomm.com/company/about
+Raspberry Pi Foundation | https://www.raspberrypi.org/ https://www.raspberrypi.org/about/ https://magazine.raspberrypi.com/
+Arduino | https://www.arduino.cc/ https://www.arduino.cc/en/about
+Ring | https://ring.com/ https://ring.com/about
+Philips Hue | https://www.philips-hue.com/en-us https://www.philips-hue.com/en-us/explore-hue
+Withings | https://www.withings.com/us/en/ https://www.withings.com/us/en/about-us
+
+# Software and AI
+OpenAI | https://openai.com/about/ https://openai.com/charter/ https://openai.com/business/ https://openai.com/
+Anthropic | https://www.anthropic.com/ https://www.anthropic.com/company
+Slack | https://slack.com/ https://slack.com/about
+Figma | https://www.figma.com/ https://www.figma.com/about/
+Canva | https://www.canva.com/newsroom/ https://www.canva.com/about/ https://www.canva.com/pro/ https://www.canva.com/education/
+Adobe | https://www.adobe.com/ https://www.adobe.com/about-adobe.html
+Shopify | https://www.shopify.com/ https://www.shopify.com/about
+Mailchimp | https://mailchimp.com/ https://mailchimp.com/about/
+Dropbox | https://www.dropbox.com/ https://www.dropbox.com/about
+Atlassian | https://www.atlassian.com/ https://www.atlassian.com/company
+Asana | https://asana.com/ https://asana.com/company
+Trello | https://trello.com/ https://trello.com/about
+Airtable | https://www.airtable.com/ https://www.airtable.com/company
+Monday.com | https://monday.com/ https://monday.com/p/about/
+Miro | https://miro.com/ https://miro.com/about/
+Zoom | https://www.zoom.com/ https://www.zoom.com/en/about/
+Salesforce | https://www.salesforce.com/ https://www.salesforce.com/company/
+HubSpot | https://www.hubspot.com/ https://www.hubspot.com/our-story
+Zendesk | https://www.zendesk.com/ https://www.zendesk.com/about/
+Intercom | https://www.intercom.com/ https://www.intercom.com/about
+GitHub | https://github.com/about https://github.com/features
+GitLab | https://about.gitlab.com/ https://about.gitlab.com/company/
+Vercel | https://vercel.com/ https://vercel.com/about
+Netlify | https://www.netlify.com/ https://www.netlify.com/about/
+Cloudflare | https://www.cloudflare.com/ https://www.cloudflare.com/about-overview/
+Twilio | https://www.twilio.com/en-us https://www.twilio.com/en-us/company
+Datadog | https://www.datadoghq.com/ https://www.datadoghq.com/about/leadership/
+Sentry | https://sentry.io/welcome/ https://sentry.io/about/
+Supabase | https://supabase.com/ https://supabase.com/company
+MongoDB | https://www.mongodb.com/ https://www.mongodb.com/company
+Snowflake | https://www.snowflake.com/en/why-snowflake/ https://www.snowflake.com/en/blog/
+Oracle | https://www.oracle.com/ https://www.oracle.com/corporate/
+IBM | https://www.ibm.com/us-en https://www.ibm.com/about
+SAP | https://www.sap.com/index.html https://www.sap.com/about/company.html
+Webflow | https://webflow.com/ https://webflow.com/about
+Squarespace | https://www.squarespace.com/ https://www.squarespace.com/about/company
+Wix | https://www.wix.com/ https://www.wix.com/about/us
+WordPress | https://wordpress.org/ https://wordpress.org/about/
+Framer | https://www.framer.com/ https://www.framer.com/about/
+1Password | https://1password.com/ https://1password.com/company
+Proton | https://proton.me/ https://proton.me/about
+Mozilla | https://www.mozilla.org/en-US/ https://www.mozilla.org/en-US/about/
+DuckDuckGo | https://duckduckgo.com/about https://duckduckgo.com/duckduckgo-help-pages/company/
+Grammarly | https://www.grammarly.com/ https://www.grammarly.com/about
+Evernote | https://evernote.com/ https://evernote.com/about-us
+Todoist | https://www.todoist.com/ https://doist.com/about
+Superhuman | https://superhuman.com/ https://superhuman.com/about
+Raycast | https://www.raycast.com/ https://www.raycast.com/about
+Basecamp | https://basecamp.com/ https://basecamp.com/about
+37signals | https://37signals.com/ https://37signals.com/thoughts/
+Zapier | https://zapier.com/ https://zapier.com/about
+Calendly | https://calendly.com/ https://calendly.com/about
+Docusign | https://www.docusign.com/ https://www.docusign.com/company
+Perplexity | https://www.perplexity.ai/hub https://www.perplexity.ai/hub/about
+Cursor | https://cursor.com/ https://cursor.com/about
+Replit | https://replit.com/ https://replit.com/about
+Hugging Face | https://huggingface.co/ https://huggingface.co/huggingface
+
+# Media, social and entertainment
+Spotify | https://newsroom.spotify.com/company-info/ https://www.spotify.com/us/premium/
+Netflix | https://about.netflix.com/en https://jobs.netflix.com/culture
+Disney Experiences | https://thewaltdisneycompany.com/about/ https://disneyparks.disney.go.com/ https://disneyconnect.com/ https://impact.disney.com/
+YouTube | https://about.youtube/ https://www.youtube.com/howyoutubeworks/
+TikTok | https://www.tiktok.com/about https://newsroom.tiktok.com/en-us
+Meta | https://about.meta.com/ https://about.meta.com/company-info/
+Pinterest | https://newsroom.pinterest.com/company/ https://business.pinterest.com/
+Reddit | https://redditinc.com/ https://www.redditinc.com/about
+Discord | https://discord.com/ https://discord.com/company
+Snapchat | https://www.snapchat.com/ https://snap.com/en-US
+LinkedIn | https://about.linkedin.com/ https://business.linkedin.com/
+Twitch | https://www.twitch.tv/p/en/about/ https://blog.twitch.tv/en/
+Hulu | https://www.hulu.com/welcome https://press.hulu.com/corporate/
+HBO Max | https://www.hbomax.com/ https://www.hbomax.com/about
+Patreon | https://www.patreon.com/ https://www.patreon.com/about
+Substack | https://substack.com/about https://substack.com/home
+Medium | https://medium.com/about https://medium.com/creators
+The New York Times | https://www.nytco.com/ https://www.nytco.com/company/mission-and-values/
+National Geographic | https://www.nationalgeographic.com/ https://www.nationalgeographic.org/society/our-story/
+TED | https://www.ted.com/about/our-organization https://www.ted.com/about/programs-initiatives
+Pixar | https://www.pixar.com/ https://www.pixar.com/our-story
+Marvel | https://www.marvel.com/ https://www.marvel.com/corporate/about
+ESPN | https://espnpressroom.com/us/ https://www.espn.com/
+NBA Careers | https://www.nba.com/ https://careers.nba.com/
+Duolingo | https://design.duolingo.com/writing/voice https://design.duolingo.com/ https://blog.duolingo.com/ https://investors.duolingo.com/
+Headspace | https://www.headspace.com/ https://www.headspace.com/about-us
+Calm | https://www.calm.com/ https://www.calm.com/about
+Strava | https://www.strava.com/ https://www.strava.com/about
+MasterClass | https://www.masterclass.com/ https://www.masterclass.com/about
+Khan Academy | https://www.khanacademy.org/about https://www.khanacademy.org/
+Coursera | https://www.coursera.org/ https://about.coursera.org/
+
+# Toys and games
+LEGO | https://www.lego.com/en-us https://www.lego.com/en-us/aboutus
+Nintendo | https://www.nintendo.com/us/ https://www.nintendo.com/us/about/
+PlayStation | https://www.playstation.com/en-us/ https://www.playstation.com/en-us/corporate/about-us/
+Xbox | https://news.xbox.com/en-us/about/ https://news.xbox.com/en-us/ https://www.xbox.com/en-US/consoles https://www.xbox.com/en-US/xbox-game-pass
+Epic Games | https://www.epicgames.com/site/en-US/home https://www.epicgames.com/site/en-US/about
+Riot Games | https://www.riotgames.com/en/who-we-are/values https://www.riotgames.com/en/work-with-us https://www.riotgames.com/en/news
+Roblox | https://corp.roblox.com/ https://about.roblox.com/
+Mattel | https://corporate.mattel.com/ https://corporate.mattel.com/purpose https://corporate.mattel.com/brand-portfolio
+Hasbro | https://corporate.hasbro.com/ https://corporate.hasbro.com/en-us/about
+Cards Against Humanity | https://www.cardsagainsthumanity.com/ https://www.cardsagainsthumanity.com/about
+Playdate | https://play.date/ https://play.date/about/
+Crayola | https://www.crayola.com/ https://www.crayola.com/about-us
+
+# Fashion and sportswear
+Adidas | https://www.adidas-group.com/en/ https://www.adidas-group.com/en/about/purpose-mission-attitude/ https://www.adidas-group.com/en/about/strategy
+Puma | https://us.puma.com/us/en https://about.puma.com/en/this-is-puma
+Under Armour | https://www.underarmour.com/en-us/ https://about.underarmour.com/
+New Balance | https://www.newbalance.com/ https://www.newbalance.com/about-new-balance/
+Converse | https://www.converse.com/ https://www.converse.com/c/about-us
+Vans | https://www.vans.com/en-us https://www.vans.com/en-us/company/about
+Reebok | https://www.reebok.com/ https://www.reebok.com/pages/about-us
+Asics | https://www.asics.com/us/en-us/ https://corp.asics.com/en/about_asics
+Hoka | https://www.hoka.com/en/us/ https://www.hoka.com/en/us/about-hoka/
+On | https://www.on.com/en-us/ https://www.on.com/en-us/about
+Brooks Running | https://www.brooksrunning.com/en_us/ https://www.brooksrunning.com/en_us/about/
+Lululemon | https://corporate.lululemon.com/ https://corporate.lululemon.com/about-us/our-story https://corporate.lululemon.com/our-impact
+Patagonia | https://www.patagonia.com/home/ https://www.patagonia.com/our-footprint/ https://www.patagonia.com/core-values/
+Arc'teryx | https://arcteryx.com/us/en https://arcteryx.com/us/en/explore/about-us
+Columbia | https://www.columbia.com/ https://www.columbia.com/about-us.html
+Allbirds | https://www.allbirds.com/pages/our-story https://www.allbirds.com/pages/our-commitment https://www.allbirds.com/pages/our-materials-sugar https://www.allbirds.com/
+Crocs Careers | https://careers.crocs.com/ https://www.crocs.com/about-crocs.html https://investors.crocs.com/overview/default.aspx
+Birkenstock | https://www.birkenstock.com/us/ https://www.birkenstock-group.com/en/ https://www.birkenstock.com/us/about-us/
+Dr. Martens | https://www.drmartens.com/us/en/ https://www.drmartens.com/us/en/about
+Timberland | https://www.timberland.com/en-us https://www.timberland.com/en-us/about-us
+Levi's | https://www.levistrauss.com/ https://investors.levistrauss.com/home/default.aspx
+Wrangler | https://www.wrangler.com/ https://www.wrangler.com/about-us.html
+Carhartt | https://www.carhartt.com/ https://www.carhartt.com/carhartt-company
+Gap | https://www.gapinc.com/en-us/about/gap https://www.gapinc.com/en-us/ https://www.gapinc.com/en-us/values
+Old Navy | https://oldnavy.gap.com/ https://www.gapinc.com/en-us/about/old-navy
+Fast Retailing | https://www.uniqlo.com/us/en/contents/lifewear/philosophy/ https://www.fastretailing.com/eng/group/strategy/uniqlobusiness.html https://www.fastretailing.com/eng/about/business/aboutuniqlo.html
+H&M Group | https://www2.hm.com/en_us/index.html https://hmgroup.com/about-us/
+Zara | https://www.zara.com/us/ https://www.inditex.com/itxcomweb/en/group/about-us
+J.Crew | https://www.jcrew.com/ https://www.jcrew.com/r/about-us
+Everlane | https://www.everlane.com/ https://www.everlane.com/about
+Ralph Lauren | https://www.ralphlauren.com/ https://corporate.ralphlauren.com/our-company
+Calvin Klein | https://www.calvinklein.us/en https://www.pvh.com/brands/calvin-klein
+Tommy Hilfiger | https://usa.tommy.com/en https://www.pvh.com/brands/tommy-hilfiger
+Louis Vuitton | https://www.lvmh.com/en/our-maisons/fashion-leather-goods/louis-vuitton
+Chanel | https://www.chanel.com/us/ https://www.chanel.com/us/about-chanel/
+Hermès Finance | https://finance.hermes.com/en/ https://finance.hermes.com/en/group/
+Prada | https://www.prada.com/us/en.html https://www.pradagroup.com/en/group/about-us.html
+Burberry | https://us.burberry.com/ https://www.burberryplc.com/company
+Tiffany & Co. | https://www.tiffany.com/ https://www.tiffany.com/world-of-tiffany/the-world-of-tiffany-timeline/
+Rolex | https://www.rolex.com/en-us https://www.rolex.com/en-us/about-rolex
+Omega | https://www.omegawatches.com/en-us/ https://www.omegawatches.com/en-us/chronicle
+Casio | https://world.casio.com/corporate/ https://www.casio.com/us/watches/gshock/about/ https://www.casio.com/us/watches/casio/standard/
+Ray-Ban | https://www.ray-ban.com/usa https://www.ray-ban.com/usa/c/about-ray-ban
+Oakley | https://www.oakley.com/en-us https://www.oakley.com/en-us/l/about-us
+Warby Parker | https://www.warbyparker.com/ https://www.warbyparker.com/history
+Bombas | https://bombas.com/ https://bombas.com/pages/giving-back https://bombas.com/pages/about-us
+Skims | https://skims.com/ https://skims.com/pages/about-us
+Gymshark | https://www.gymshark.com/ https://www.gymshark.com/pages/about-us
+Supreme | https://us.supreme.com/pages/about-us https://supreme.com/about
+Stüssy | https://www.stussy.com/pages/about-stussy https://www.stussy.com/blogs/features
+Victoria's Secret | https://www.victoriassecret.com/us/ https://www.victoriassecretandco.com/our-company/about-us
+
+# Outdoor
+REI | https://www.rei.com/ https://www.rei.com/about-rei
+Yeti | https://www.yeti.com/ https://www.yeti.com/our-story.html
+Stanley | https://www.stanley1913.com/ https://www.stanley1913.com/pages/about-us
+Hydro Flask | https://www.hydroflask.com/ https://www.hydroflask.com/about-us
+Osprey | https://www.osprey.com/ https://www.osprey.com/about-us
+Black Diamond | https://blackdiamondequipment.com/blogs/stories https://www.blackdiamondequipment.com/en_US/content/about-us/ https://eu.blackdiamondequipment.com/
+Cotopaxi | https://www.cotopaxi.com/ https://www.cotopaxi.com/pages/about-us
+L.L.Bean | https://www.llbean.com/ https://www.llbean.com/llb/shop/516918
+Burton | https://www.burton.com/us/en/home https://www.burton.com/us/en/content/our-story.html
+Peloton | https://www.onepeloton.com/ https://www.onepeloton.com/company
+Trek | https://www.trekbikes.com/us/en_US/ https://www.trekbikes.com/us/en_US/company/
+Specialized | https://www.specialized.com/us/en https://www.specialized.com/us/en/about-us
+
+# Beauty and personal care
+Dove | https://www.dove.com/us/en/home.html https://www.dove.com/us/en/stories/about-dove.html
+Old Spice | https://oldspice.com/ https://oldspice.com/pages/about
+Gillette | https://gillette.com/ https://gillette.com/en-us/about/our-story
+Dollar Shave Club | https://us.dollarshaveclub.com/ https://us.dollarshaveclub.com/pages/about-us
+Harry's | https://www.harrys.com/en/us https://www.harrys.com/en/us/our-story
+Glossier | https://www.glossier.com/ https://www.glossier.com/pages/about
+Fenty Beauty | https://fentybeauty.com/ https://fentybeauty.com/pages/about-fenty
+Sephora | https://www.sephora.com/ https://www.sephora.com/beauty/about-us https://www.inside-sephora.com/en
+Ulta Beauty | https://www.ulta.com/ https://www.ulta.com/company/about-us
+L'Oréal | https://www.lorealparisusa.com/ https://www.loreal.com/en/group/about-loreal/
+Maybelline | https://www.maybelline.com/ https://www.maybelline.com/about-us
+MAC Cosmetics | https://www.maccosmetics.com/ https://www.maccosmetics.com/our-story
+Estée Lauder Companies | https://www.esteelauder.com/ https://www.elcompanies.com/en/who-we-are
+Clinique | https://www.clinique.com/ https://www.clinique.com/about-us
+Kiehl's | https://www.kiehls.com/ https://www.kiehls.com/about-us.html
+Aesop | https://www.aesop.com/us/ https://www.aesop.com/us/r/about/
+The Ordinary | https://theordinary.com/en-us https://theordinary.com/en-us/about-us.html
+CeraVe | https://www.cerave.com/ https://www.cerave.com/about-cerave
+Neutrogena | https://www.neutrogena.com/ https://www.neutrogena.com/about-us
+Nivea | https://www.nivea.com/ https://www.nivea.co.uk/about-us
+Lush | https://www.lush.com/us/en_us https://weare.lush.com/lush-life/our-values/
+The Body Shop | https://www.thebodyshop.com/en-gb/about-us/a/a00001 https://www.thebodyshop.com/en-gb/about-us/our-story/a/a00002 https://www.thebodyshop.com/blogs/news
+Burt's Bees | https://www.burtsbees.com/our-story https://www.burtsbees.com/sustainability/ https://www.burtsbees.com/our-values/
+Method | https://methodproducts.com/ https://methodproducts.com/about-us/
+Colgate | https://www.colgate.com/en-us https://www.colgatepalmolive.com/en-us/who-we-are
+Quip | https://www.getquip.com/pages/about-us https://www.getquip.com/blogs/news https://www.getquip.com/collections/electric-toothbrush
+Drunk Elephant | https://www.drunkelephant.com/ https://www.drunkelephant.com/philosophy.html
+Native | https://www.nativecos.com/pages/our-story https://www.nativecos.com/blogs/news https://www.nativecos.com/pages/faq
+Liquid I.V. | https://www.liquid-iv.com/ https://www.liquid-iv.com/pages/our-story
+
+# Food and drink
+Coca-Cola | https://www.coca-cola.com/us/en https://www.coca-colacompany.com/about-us
+PepsiCo | https://www.pepsi.com/ https://www.pepsico.com/who-we-are/about-pepsico
+Red Bull | https://www.redbull.com/us-en/energydrink https://www.redbull.com/us-en/energydrink/company-profile
+Monster Energy | https://www.monsterenergy.com/en-us/ https://www.monsterenergy.com/en-us/about-us/
+Gatorade | https://www.gatorade.com/ https://www.gatorade.com/company
+Liquid Death | https://liquiddeath.com/ https://liquiddeath.com/pages/manifesto
+LaCroix | https://www.lacroixwater.com/ https://www.lacroixwater.com/about/ https://www.lacroixwater.com/nutritional-faqs/
+Olipop | https://drinkolipop.com/ https://drinkolipop.com/pages/our-story https://drinkolipop.com/pages/about-us
+Poppi | https://drinkpoppi.com/ https://drinkpoppi.com/pages/about-us
+Oatly | https://www.oatly.com/en-us https://www.oatly.com/en-us/oatly-who
+Innocent Drinks | https://www.innocentdrinks.co.uk/ https://www.innocentdrinks.co.uk/us/our-story
+Starbucks at Home | https://www.starbucks.com/about-us/ https://athome.starbucks.com/ https://athome.starbucks.com/about-us
+Dunkin' at Home | https://news.dunkindonuts.com/about https://news.dunkindonuts.com/ https://www.dunkinathome.com/ https://www.dunkinathome.com/our-story
+Blue Bottle Coffee | https://bluebottlecoffee.com/us/eng https://bluebottlecoffee.com/us/eng/our-story
+Nespresso | https://nestle-nespresso.com/ https://www.nespresso.com/us/en/sustainability https://www.sustainability.nespresso.com/
+McDonald's | https://www.mcdonalds.com/us/en-us.html https://corporate.mcdonalds.com/corpmcd/our-company.html
+Burger King | https://news.bk.com/ https://www.rbi.com/English/brands/burger-king/default.aspx https://careers.bk.com/
+Wendy's | https://www.wendys.com/ https://www.wendys.com/who-we-are
+Taco Bell | https://www.tacobell.com/ https://www.tacobell.com/about-us
+Chipotle | https://www.chipotle.com/ https://www.chipotle.com/about-us
+KFC | https://global.kfc.com/ https://global.kfc.com/our-history/
+Popeyes | https://www.popeyes.co.uk/our-story https://www.popeyes.com/our-story https://news.popeyes.com/
+Chick-fil-A | https://www.chick-fil-a.com/ https://www.chick-fil-a.com/about/who-we-are
+Shake Shack | https://shakeshack.com/ https://shakeshack.com/about-us
+Five Guys | https://www.fiveguys.com/ https://www.fiveguys.com/our-story/
+Sweetgreen | https://www.sweetgreen.com/ https://www.sweetgreen.com/mission
+Domino's | https://www.dominos.com/ https://biz.dominos.com/about/
+Pizza Hut | https://aboutpizzahut.com/ https://blog.pizzahut.com/ https://blog.pizzahut.com/our-story/
+Subway | https://www.subway.com/en-us https://www.subway.com/en-us/aboutus
+Krispy Kreme | https://www.krispykreme.co.uk/our-story https://www.krispykreme.co.uk/ https://investors.krispykreme.com/overview/default.aspx
+Ben & Jerry's | https://www.benjerry.com/ https://www.benjerry.com/about-us https://www.benjerry.com/values
+Häagen-Dazs | https://www.icecream.com/us/en/brands/haagen-dazs https://www.haagen-dazs.us/our-story
+Hershey's | https://www.hersheyland.com/ https://www.thehersheycompany.com/en_us/home/about-us.html
+M&M's | https://www.mms.com/en-us/ https://www.mms.com/en-us/about-us
+Cadbury | https://www.cadbury.co.uk/ https://www.cadbury.co.uk/about/our-story/
+Tony's Chocolonely | https://tonyschocolonely.com/ https://us.tonyschocolonely.com/ https://us.tonyschocolonely.com/pages/our-story https://tonysopenchain.com/
+Oreo | https://www.oreo.com/ https://www.oreo.com/about-us
+Doritos | https://www.doritos.com/products https://www.pepsico.com/our-brands/doritos
+Lay's | https://www.lays.com/our-story https://www.lays.com/about https://www.lays.com/faq
+Pringles | https://www.pringles.com/us/home.html https://www.pringles.com/us/about-us.html
+WK Kellogg Co | https://www.wkkellogg.com/ https://www.wkkellogg.com/en-us/about-us.html https://www.kelloggs.co.uk/en-gb/our-story.html
+Cheerios | https://www.cheerios.com/ https://www.cheerios.com/our-story
+Quaker | https://www.quakeroats.com/oats-do-more/quaker-history https://www.quakeroats.com/oats-do-more/health-benefits https://www.quakeroats.co.uk/
+Kraft Heinz | https://www.kraftheinzcompany.com/ https://www.kraftheinzcompany.com/company.html
+Heinz | https://www.heinz.com/ https://www.heinz.com/en-US/our-story
+Campbell's | https://www.campbells.com/ https://www.campbellsoupcompany.com/about-us/
+Chobani | https://www.chobani.com/ https://www.chobani.com/impact https://www.chobani.com/about
+Beyond Meat | https://www.beyondmeat.com/en-US/ https://www.beyondmeat.com/en-US/about/
+Impossible Foods | https://impossiblefoods.com/ https://impossiblefoods.com/company
+Clif Bar | https://www.clifbar.com/ https://www.clifbar.com/who-we-are
+Kind | https://www.kindsnacks.com/ https://www.kindsnacks.com/pages/our-story
+RXBAR | https://www.rxbar.com/ https://www.rxbar.com/en_US/about-us.html
+Graza | https://www.graza.co/ https://www.graza.co/pages/about-us https://www.graza.co/pages/faq
+Fly by Jing | https://flybyjing.com/ https://flybyjing.com/pages/our-story
+Magic Spoon | https://magicspoon.com/ https://magicspoon.com/pages/our-story
+King Arthur Baking | https://www.kingarthurbaking.com/ https://www.kingarthurbaking.com/about
+Trader Joe's | https://www.traderjoes.com/home https://www.traderjoes.com/home/about-us
+Whole Foods Market | https://www.wholefoodsmarket.com/ https://www.wholefoodsmarket.com/company-info
+Guinness | https://www.guinness.com/en-us https://www.guinness.com/en-us/our-story
+Heineken | https://www.heineken.com/us/en/home/ https://www.theheinekencompany.com/our-company
+Budweiser | https://us.budweiser.com/ https://www.anheuser-busch.com/brands/budweiser
+Corona | https://www.coronausa.com/ https://www.coronausa.com/pages/about https://www.cbrands.com/brands/corona-extra
+Jack Daniel's | https://www.jackdaniels.com/en-us https://www.jackdaniels.com/en-us/our-story
+Absolut | https://www.absolut.com/en-us/ https://www.absolut.com/en-us/about/
+Athletic Brewing | https://athleticbrewing.com/ https://athleticbrewing.com/pages/about-us https://athleticbrewing.com/pages/our-company
+HelloFresh | https://www.hellofresh.com/ https://www.hellofresh.com/about/our-story
+
+# Retail
+Amazon | https://www.aboutamazon.com/ https://www.aboutamazon.com/about-us
+Walmart | https://corporate.walmart.com/about https://corporate.walmart.com/purpose https://corporate.walmart.com/about/history
+Costco | https://www.costco.com/ https://investor.costco.com/company-profile/default.aspx https://www.costco.com/sustainability-introduction.html
+Best Buy | https://www.bestbuy.com/ https://corporate.bestbuy.com/about-best-buy/
+eBay | https://pages.ebay.com/ https://innovation.ebayinc.com/ https://investors.ebayinc.com/overview/default.aspx
+Etsy | https://www.etsy.com/about https://www.etsy.com/
+Wayfair | https://www.aboutwayfair.com/careers/our-values https://www.aboutwayfair.com/who-we-are
+Chewy | https://be.chewy.com/ https://be.chewy.com/about/ https://careers.chewy.com/us/en/about-us
+BarkBox | https://www.barkbox.com/ https://www.bark.co/ https://post.bark.co/
+Nordstrom | https://www.nordstrom.com/ https://press.nordstrom.com/company
+Macy's | https://www.macysinc.com/ https://www.macysinc.com/about/history https://www.macysinc.com/purpose
+Kroger | https://www.kroger.com/ https://www.thekrogerco.com/about-kroger/
+Aldi | https://corporate.aldi.us/ https://corporate.aldi.us/en/about-aldi https://corporate.aldi.us/en/corporate-responsibility
+Lidl | https://corporate.lidl.com/ https://corporate.lidl.com/about https://careers.lidl.com/ https://corporate.lidl.co.uk/
+Tesco | https://www.tescoplc.com/ https://www.tescoplc.com/about https://www.tescoplc.com/about/our-purpose
+John Lewis | https://www.johnlewis.com/ https://www.johnlewispartnership.co.uk/about/who-we-are.html
+7-Eleven | https://corp.7-eleven.com/ https://corp.7-eleven.com/corp/7-eleven-profile https://franchise.7-eleven.com/
+Urban Outfitters | https://www.urbanoutfitters.com/ https://www.urbn.com/our-brands/urban-outfitters
+Anthropologie | https://www.anthropologie.com/ https://www.urbn.com/our-brands/anthropologie
+Moleskine | https://www.moleskine.com/en-us/ https://www.moleskine.com/en-us/about-us/
+Field Notes | https://fieldnotesbrand.com/ https://fieldnotesbrand.com/about
+
+# Home and tools
+IKEA | https://www.ikea.com/us/en/ https://www.ikea.com/us/en/this-is-ikea/about-us/
+Dyson | https://www.dyson.com/en https://www.dyson.com/discover/insights
+KitchenAid | https://www.kitchenaid.com/ https://www.kitchenaid.com/about-us.html
+Le Creuset | https://www.lecreuset.com/ https://www.lecreuset.com/about-le-creuset/about-le-creuset.html
+Lodge | https://www.lodgecastiron.com/ https://www.lodgecastiron.com/pages/our-story https://www.lodgecastiron.com/pages/about-lodge
+OXO | https://www.oxo.com/ https://www.oxo.com/our-story
+Our Place | https://fromourplace.com/ https://fromourplace.com/pages/our-mission
+Casper | https://casper.com/ https://casper.com/pages/about https://casper.com/pages/about-us
+Purple | https://purple.com/ https://purple.com/about-us
+Brooklinen | https://www.brooklinen.com/ https://www.brooklinen.com/pages/our-story https://www.brooklinen.com/pages/about-us
+West Elm | https://www.westelm.com/ https://www.westelm.com/pages/about-us/
+Crate & Barrel | https://www.crateandbarrel.com/ https://www.crateandbarrel.com/about-us/
+Pottery Barn | https://www.potterybarn.com/ https://www.potterybarn.com/pages/about-us/
+Herman Miller | https://www.hermanmiller.com/ https://www.hermanmiller.com/about/
+Steelcase | https://www.steelcase.com/ https://www.steelcase.com/discover/steelcase/our-company/
+Vitsœ | https://www.vitsoe.com/us https://www.vitsoe.com/us/about
+Muji | https://www.muji.us/ https://www.muji.us/pages/about-muji https://ryohin-keikaku.jp/eng/
+Weber | https://www.weber.com/US/en/home/ https://www.weber.com/US/en/about-us/ https://www.weber.com/US/en/heritage/
+Traeger | https://www.traeger.com/ https://www.traeger.com/our-story
+Tide | https://tide.com/en-us https://tide.com/en-us/about-tide
+Clorox | https://www.clorox.com/ https://www.thecloroxcompany.com/company/
+Lysol | https://www.lysol.com/ https://www.lysol.com/about-us
+Charmin | https://www.charmin.com/en-us https://www.charmin.com/en-us/about-us
+Seventh Generation | https://www.seventhgeneration.com/home https://www.seventhgeneration.com/values/mission
+Home Depot | https://www.homedepot.com/ https://corporate.homedepot.com/page/about-us
+Lowe's | https://corporate.lowes.com/who-we-are https://corporate.lowes.com/ https://corporate.lowes.com/our-responsibilities
+DeWalt | https://www.dewalt.com/ https://www.dewalt.com/about-us
+Bosch | https://www.bosch.us/ https://www.bosch.us/our-company/
+Makita | https://www.makitatools.com/ https://www.makitatools.com/company/about
+Stihl | https://www.stihlusa.com/ https://www.stihlusa.com/about-stihl/
+Snap-on | https://www.snapon.com/EN/US/About-Us https://www.snapon.com/EN/US https://shop.snapon.com/
+Leatherman | https://www.leatherman.com/ https://www.leatherman.com/our-story.html https://www.leatherman.com/pages/our-story
+Victorinox | https://www.victorinox.com/en-US/ https://www.victorinox.com/en-US/About-Us/cms/aboutus/
+3M | https://www.3m.com/ https://www.3m.com/3M/en_US/company-us/about-3m/
+Caterpillar | https://www.caterpillar.com/ https://www.caterpillar.com/en/company.html
+John Deere | https://www.deere.com/en/our-company/ https://www.deere.com/en/our-company/history/ https://www.deere.com/en/sustainability/
+WD-40 | https://www.wd40.com/ https://www.wd40.com/history/
+Sherwin-Williams | https://www.sherwin-williams.com/ https://corporate.sherwin-williams.com/about-us.html
+Benjamin Moore | https://www.benjaminmoore.com/en-us https://www.benjaminmoore.com/en-us/about-us
+Farrow & Ball | https://www.farrow-ball.com/ https://www.farrow-ball.com/about-us
+
+# Cars and motorcycles
+Toyota | https://www.toyota.com/ https://www.toyota.com/about/
+Honda | https://global.honda/en/ https://global.honda/en/brand/ https://hondanews.com/en-US/
+Ford | https://corporate.ford.com/about.html https://corporate.ford.com/about/purpose.html https://www.fromtheroad.ford.com/us/en https://www.ford.com/trucks/f150/
+Chevrolet | https://www.chevrolet.com/ https://www.chevrolet.com/about
+Jeep | https://www.stellantis.com/en/brands/jeep https://www.jeep.co.uk/
+Subaru | https://www.subaru.com/ https://www.subaru.com/about/index.html
+Volvo Cars | https://www.volvocars.com/intl/ https://www.media.volvocars.com/global/en-gb/corporate
+Volkswagen | https://www.vw.com/en.html https://www.volkswagen-group.com/en/volkswagen-16102
+BMW | https://www.bmwusa.com/ https://www.bmwgroup.com/en/company.html
+Mercedes-Benz | https://www.mbusa.com/en/home https://group.mercedes-benz.com/company/
+Audi | https://www.audiusa.com/en/ https://www.audi.com/en/company/
+Porsche | https://www.porsche.com/usa/ https://www.porsche.com/usa/aboutporsche/
+Ferrari | https://www.ferrari.com/en-US https://www.ferrari.com/en-US/corporate/about-us
+Lamborghini | https://www.lamborghini.com/en-en/company https://www.lamborghini.com/en-en/history https://www.lamborghini.com/en-en/models/temerario https://www.lamborghini.com/en-en
+Mini | https://www.miniusa.com/ https://www.miniusa.com/about.html
+Hyundai | https://www.hyundaiusa.com/us/en https://www.hyundai.com/worldwide/en/company
+Kia | https://worldwide.kia.com/int/company/about-kia https://www.kia.com/us/en/about-us https://www.kiamedia.com/us/en
+Nissan | https://www.nissanusa.com/ https://www.nissanusa.com/about.html
+Mazda | https://www.mazdausa.com/ https://www.mazdausa.com/why-mazda
+Rivian | https://rivian.com/ https://rivian.com/our-company
+Lucid | https://lucidmotors.com/ https://lucidmotors.com/company
+Polestar | https://www.polestar.com/us/ https://about.polestar.com/
+Harley-Davidson | https://www.harley-davidson.com/us/en/index.html https://www.harley-davidson.com/us/en/about-us/company.html
+Ducati | https://www.ducati.com/us/en/home https://www.ducati.com/us/en/company
+Vespa | https://www.vespa.com/us_EN/ https://www.vespa.com/us_EN/heritage/
+Michelin | https://www.michelinman.com/ https://www.michelin.com/en/group/about-us
+
+# Travel and transport
+Lyft | https://www.lyft.com/ https://www.lyft.com/about
+DoorDash | https://about.doordash.com/en-us https://www.doordash.com/
+Instacart | https://www.instacart.com/company https://www.instacart.com/
+Booking.com | https://news.booking.com/en-us/ https://careers.booking.com/ https://partner.booking.com/en-us https://www.bookingholdings.com/brands/booking/
+Expedia Group | https://www.expediagroup.com/ https://www.expediagroup.com/our-brands/default.aspx https://newsroom.expedia.com/
+Tripadvisor | https://tripadvisor.mediaroom.com/US-about-us https://www.tripadvisor.com/
+Kayak | https://www.kayak.com/about https://www.kayak.com/news/ https://www.kayak.com/business
+Skyscanner | https://www.skyscanner.com/ https://www.skyscanner.net/about-us
+Hopper | https://hopper.com/ https://hopper.com/about
+Marriott | https://www.marriott.com/default.mi https://www.marriott.com/about/culture-and-values/history.mi
+Hilton | https://www.hilton.com/en/ https://www.hilton.com/en/corporate/
+Hyatt | https://www.hyatt.com/ https://about.hyatt.com/en.html
+Four Seasons | https://www.fourseasons.com/ https://www.fourseasons.com/about_four_seasons/
+Ace Hotel | https://acehotel.com/ https://acehotel.com/about/
+Southwest Airlines | https://www.southwest.com/ https://www.southwest.com/about-southwest/
+Delta Air Lines | https://www.delta.com/ https://news.delta.com/ https://news.delta.com/corporate-stats-and-facts
+United Airlines | https://www.united.com/en/us https://www.united.com/en/us/fly/company/company-info/about-united.html
+American Airlines | https://www.aa.com/ https://www.aa.com/i18n/customer-service/about-us/about-us.jsp
+JetBlue | https://www.jetblue.com/ https://www.jetblue.com/our-company
+Alaska Airlines | https://www.alaskaair.com/ https://news.alaskaair.com/
+The Emirates Group | https://www.emirates.com/us/english/about-us/ https://www.emirates.com/media-centre/ https://www.theemiratesgroup.com/
+Singapore Airlines | https://www.singaporeair.com/en_UK/sg/flying-withus/our-story/ https://www.singaporeair.com/en-gb/about-us/
+Virgin Atlantic | https://www.virginatlantic.com/en-US https://corporate.virginatlantic.com/gb/en.html
+Ryanair | https://www.ryanair.com/us/en https://corporate.ryanair.com/about-us/
+Amtrak | https://www.amtrak.com/home.html https://www.amtrak.com/about-amtrak
+Away | https://www.awaytravel.com/ https://www.awaytravel.com/pages/our-story https://www.awaytravel.com/pages/about
+Rimowa | https://www.rimowa.com/us/en/home https://www.rimowa.com/us/en/our-story.html
+Samsonite | https://shop.samsonite.com/ https://shop.samsonite.com/about-samsonite.html
+FedEx | https://www.fedex.com/en-us/home.html https://www.fedex.com/en-us/about.html
+UPS | https://about.ups.com/us/en/home.html https://about.ups.com/us/en/our-company.html
+SpaceX | https://www.spacex.com/vehicles/starship/ https://www.spacex.com/humanspaceflight/
+Boeing | https://www.boeing.com/ https://www.boeing.com/company
+NASA | https://www.nasa.gov/ https://www.nasa.gov/about/
+WeWork | https://www.wework.com/ https://www.wework.com/info/about-us
+
+# Finance
+Visa | https://usa.visa.com/ https://usa.visa.com/about-visa.html
+Mastercard | https://www.mastercard.us/en-us.html https://www.mastercard.com/us/en/for-the-world/about-us.html
+American Express | https://www.americanexpress.com/ https://about.americanexpress.com/
+PayPal | https://about.pypl.com/ https://newsroom.paypal-corp.com/ https://newsroom.paypal-corp.com/about
+Venmo | https://venmo.com/ https://venmo.com/about/us/
+Cash App | https://cash.app/ https://cash.app/about
+Square | https://squareup.com/us/en https://squareup.com/us/en/about
+Klarna | https://www.klarna.com/us/ https://www.klarna.com/us/about-us/
+Affirm | https://www.affirm.com/ https://www.affirm.com/about-us
+Wise | https://wise.com/us/ https://wise.com/us/about/our-story
+Revolut | https://www.revolut.com/en-US/ https://www.revolut.com/about-revolut/
+Monzo | https://monzo.com/ https://monzo.com/about
+Robinhood | https://robinhood.com/us/en/ https://robinhood.com/us/en/about-us/
+Coinbase | https://www.coinbase.com/ https://www.coinbase.com/about
+JPMorganChase | https://www.chase.com/ https://www.jpmorganchase.com/about
+Bank of America | https://www.bankofamerica.com/ https://about.bankofamerica.com/en
+Capital One | https://www.capitalone.com/ https://www.capitalone.com/about/
+Goldman Sachs | https://www.goldmansachs.com/ https://www.goldmansachs.com/our-firm
+Vanguard | https://investor.vanguard.com/home https://corporate.vanguard.com/content/corporatesite/us/en/corp/who-we-are.html
+Fidelity | https://www.fidelity.com/ https://www.fidelity.com/about-fidelity/our-company
+Charles Schwab | https://www.schwab.com/why-schwab https://www.aboutschwab.com/ https://www.schwab.com/learn
+Mint Mobile | https://www.mintmobile.com/ https://www.mintmobile.com/about-us/
+Ramp | https://ramp.com/ https://ramp.com/about-us
+Brex | https://www.brex.com/ https://www.brex.com/about
+Mercury | https://mercury.com/ https://mercury.com/about
+Intuit | https://www.intuit.com/ https://www.intuit.com/company/
+Geico | https://www.geico.com/ https://www.geico.com/about/corporate/at-a-glance/
+Progressive | https://www.progressive.com/ https://www.progressive.com/about/
+State Farm | https://www.statefarm.com/ https://www.statefarm.com/about-us
+Allstate | https://www.allstate.com/ https://www.allstatecorporation.com/about.aspx
+Lemonade | https://www.lemonade.com/ https://www.lemonade.com/about
+
+# Health
+Pfizer | https://www.pfizer.co.uk/ https://www.pfizer.co.uk/about-us
+Moderna | https://www.modernatx.com/en-US https://www.modernatx.com/en-US/about-us/our-story
+Johnson & Johnson | https://www.jnj.com/ https://www.jnj.com/about-jnj
+CVS | https://www.cvshealth.com/ https://www.cvshealth.com/about.html https://www.cvshealth.com/about/our-strategy.html
+Walgreens | https://www.walgreens.com/ https://www.walgreens.com/topic/about/company.jsp
+Mayo Clinic | https://www.mayoclinic.org/ https://www.mayoclinic.org/about-mayo-clinic
+One Medical | https://www.onemedical.com/ https://www.onemedical.com/about/
+Hims | https://www.hims.com/ https://www.hims.com/about
+Ro | https://ro.co/ https://ro.co/about/
+23andMe | https://www.23andme.com/ https://www.23andme.com/about/
+Tylenol | https://www.tylenol.com/ https://www.tylenol.com/about-us
+Band-Aid | https://www.band-aid.com/ https://www.band-aid.com/brand-heritage
+
+# Services and nonprofits
+AT&T | https://www.att.com/internet/fiber/ https://www.att.com/wireless/
+Verizon | https://www.verizon.com/ https://www.verizon.com/about/our-company
+T-Mobile | https://www.t-mobile.com/ https://www.t-mobile.com/about-us
+Angi | https://www.angi.com/ https://www.angi.com/about.htm
+Taskrabbit | https://www.taskrabbit.com/ https://www.taskrabbit.com/about
+Zillow | https://www.zillow.com/ https://www.zillowgroup.com/about-zillow-group/
+Redfin | https://www.redfin.com/ https://www.redfin.com/about
+Indeed | https://www.indeed.com/about https://www.indeed.com/about/our-company
+Yelp for Business | https://www.yelp-press.com/ https://blog.yelp.com/ https://business.yelp.com/
+Tinder | https://www.tinderpressroom.com/ https://tinder.com/en/about-tinder https://policies.tinder.com/community-guidelines/intl/en/
+Hinge | https://hinge.co/ https://hinge.co/mission
+Bumble | https://bumble.com/en-us/ https://bumble.com/en/about
+Kickstarter | https://updates.kickstarter.com/ https://help.kickstarter.com/hc/en-us
+GoFundMe | https://www.gofundme.com/ https://www.gofundme.com/c/about-us
+Wikipedia | https://wikimediafoundation.org/ https://wikimediafoundation.org/about/
+Charity: Water | https://www.charitywater.org/ https://www.charitywater.org/about
+WWF | https://www.worldwildlife.org/ https://www.worldwildlife.org/about
+American Red Cross | https://www.redcross.org/ https://www.redcross.org/about-us/who-we-are.html
+UNICEF | https://www.unicef.org/ https://www.unicef.org/about-unicef
+Deloitte | https://www.deloitte.com/us/en.html https://www.deloitte.com/us/en/about.html
+McKinsey | https://www.mckinsey.com/about-us https://www.mckinsey.com/about-us/overview/our-purpose-mission-and-values
+Accenture | https://www.accenture.com/us-en https://www.accenture.com/us-en/about/company-index
+Ogilvy | https://www.ogilvy.com/ https://www.ogilvy.com/about
+Pentagram | https://www.pentagram.com/ https://www.pentagram.com/about
+IDEO | https://www.ideo.com/ https://www.ideo.com/about

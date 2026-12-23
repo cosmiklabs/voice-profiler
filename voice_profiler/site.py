@@ -192,8 +192,7 @@ def library_page(guides):
                       f'<figcaption>{source_link(url)}, read {guide["read"]}</figcaption></figure>')
         kind = " · ".join(filter(None, (guide["industry"], guide["type"])))
         cards.append(
-            f'<li class="card {hue(guide)}" data-slug="{escape(guide["slug"])}" '
-            f'style="view-transition-name:guide-{escape(guide["slug"])}">'
+            f'<li class="card {hue(guide)}" data-slug="{escape(guide["slug"])}">'
             f'<p class="kind">{escape(kind)}</p>'
             f'<h2 class="voice"{name_style(guide)}><a href="{href(guide)}">{escape(guide["brand"])}</a></h2>'
             f'{sample}<p class="match" hidden></p>'
@@ -232,6 +231,12 @@ def library_page(guides):
         '<span class="technical">technical</span>. '
         'Levels are an AI reading of a few pages, not a measurement.</p></section>')
     return layout("Library", f'<div class="library">{content}</div>', library=True)
+
+
+def model_name(model):
+    """Turn claude-opus-5-6 into Opus 5.6, and opus into Opus."""
+    family, *version = model.removeprefix("claude-").split("-")
+    return " ".join([family.capitalize(), ".".join(version)]).strip()
 
 
 def similar(guide, guides, count=3):
@@ -323,7 +328,7 @@ def profile_page(guide, guides):
         f'<div class="about"><p class="lede">{cited(guide, guide["summary"])}</p>'
         f'<ul class="tags">{tags(guide, linked=True)}</ul></div>'
         f'<div class="side">{meters(guide)}{copy_button("Copy guide", guide["body"])}</div>'
-        f'<p class="provenance">AI-generated with Claude ({escape(guide["model"])}) from '
+        f'<p class="provenance">AI-generated with Claude {escape(model_name(guide["model"]))} from '
         f'<a href="#sources">{pages}</a>, read on '
         f'<time datetime="{escape(guide["generated_at"])}">{guide["read"]}</time>. '
         f'Each quotation links to its source. Not reviewed or endorsed by {brand}.</p></div>'
@@ -345,12 +350,17 @@ def disclaimer_page():
 
 
 def search_data(guides):
-    """The text of every guide, as a script so that search also works from a local file."""
-    keys = ("slug", "brand", "industry", "type", "traits", "levels", "urls", "read", "body")
+    """What search needs, as two scripts so that it also works from a local file.
+
+    The first is small and runs the filters. The second holds the text of every guide.
+    """
+    keys = ("slug", "brand", "industry", "type", "traits", "levels", "urls", "read")
     headings = {heading: key for key, heading in SECTIONS.items()}
     data = {"headings": headings, "labels": {**TOPICS, "rules": "Rules", "constraints": "Rules", "caveats": "Limits"},
             "guides": [{**{key: guide[key] for key in keys}, "href": href(guide)} for guide in guides]}
-    return "window.LIBRARY = " + json.dumps(data, ensure_ascii=False) + ";\n"
+    text = {guide["slug"]: guide["body"] for guide in guides}
+    return ("window.LIBRARY = " + json.dumps(data, ensure_ascii=False) + ";\n",
+            "window.LIBRARY.text = " + json.dumps(text, ensure_ascii=False) + ";\n")
 
 
 def build(root):
@@ -364,7 +374,8 @@ def build(root):
     out.mkdir(exist_ok=True)
     for asset in ASSETS.iterdir():
         (out / asset.name).write_bytes(asset.read_bytes())
-    (out / "guides.js").write_text(search_data(guides))
+    for name, script in zip(("guides.js", "text.js"), search_data(guides)):
+        (out / name).write_text(script)
     for guide in guides:
         (out / guide["file"]).write_text(profile_page(guide, guides))
     (out / "index.html").write_text(library_page(guides))

@@ -53,19 +53,35 @@ const termsOf = query => normalize(query).trim().split(/\s+/).filter(Boolean);
 // The panel that shows each section, where that is not the section's own name.
 const PANELS = {constraints: 'rules', caveats: 'sources'};
 
+const load = src => new Promise((resolve, reject) => {
+  document.head.append(element('script', {src, onload: resolve, onerror: reject}));
+});
+
 let library;
 function loadLibrary() {
-  return library ??= new Promise((resolve, reject) => {
-    const script = element('script', {src: './guides.js', onerror: reject});
-    script.onload = () => resolve(window.LIBRARY.guides.map(readGuide));
-    document.head.append(script);
+  return library ??= load('./guides.js').then(() => window.LIBRARY.guides.map(guide => {
+    const about = normalize([guide.brand, guide.industry, guide.type, ...guide.traits].join(' '));
+    return {...guide, about, name: normalize(guide.brand), passages: [], everything: about};
+  }));
+}
+
+// The text of every guide is large, so it loads after the page is ready to use.
+let text;
+function loadText() {
+  return text ??= loadLibrary().then(async guides => {
+    await load('./text.js');
+    for (const guide of guides) {
+      guide.passages = passagesOf(guide, window.LIBRARY.text[guide.slug]);
+      guide.everything = guide.about + ' ' + guide.passages.map(passage => passage.plain).join(' ');
+    }
+    delete window.LIBRARY.text;
   });
 }
 
-function readGuide(guide) {
+function passagesOf(guide, body) {
   const {headings, labels} = window.LIBRARY;
   const passages = [];
-  guide.body.split(/^## /m).forEach((chapter, i) => {
+  body.split(/^## /m).forEach((chapter, i) => {
     const lines = chapter.split('\n').filter(Boolean);
     const heading = lines.shift().split(' · ')[0];
     if (heading === 'Sources') return;
@@ -84,9 +100,7 @@ function readGuide(guide) {
       passages.push({...section, text, plain: normalize(withoutMarks(text))});
     });
   });
-  const about = normalize([guide.brand, guide.industry, guide.type, ...guide.traits].join(' '));
-  return {...guide, passages, about, name: normalize(guide.brand),
-          everything: about + ' ' + passages.map(passage => passage.plain).join(' ')};
+  return passages;
 }
 
 const matches = (guide, terms) => terms.every(term => guide.everything.includes(term));
@@ -193,13 +207,13 @@ if (form) {
     const type = chosen('type');
     const industry = chosen('industry');
     const trait = chosen('trait');
+    const found = guides.filter(guide => matches(guide, terms));
     const tests = {
-      q: guide => matches(guide, terms),
       type: guide => !type.length || type.includes(guide.type),
       industry: guide => !industry.length || industry.includes(guide.industry),
       trait: guide => trait.every(value => guide.traits.includes(value)),
     };
-    const passing = skipped => guides.filter(guide =>
+    const passing = skipped => found.filter(guide =>
       Object.entries(tests).every(([name, test]) => name === skipped || test(guide)));
 
     const shown = passing();
@@ -268,12 +282,23 @@ if (form) {
   $('[data-clear]').addEventListener('click', clearAll);
   onShortcut(() => query.select());
 
+  // The chosen card grows into the guide's heading.
+  cards.addEventListener('click', event => {
+    const card = event.target.closest('h2 a')?.closest('.card');
+    for (const other of items.values()) other.style.viewTransitionName = other === card ? `guide-${card.dataset.slug}` : '';
+  });
+
   readAddress();
   loadLibrary().then(guides => {
     change = () => { writeAddress(); update(guides); };
     query.addEventListener('input', () => { writeAddress(); update(guides); });
     form.addEventListener('change', event => { if (event.target !== query) change(); });
     update(guides);
+    const addText = () => loadText().then(() => { if (query.value.trim()) update(guides); },
+      () => { $('#count').textContent = 'Only names and traits can be searched. Reload the page to search the full text.'; });
+    if (query.value.trim()) addText();
+    query.addEventListener('focus', addText, {once: true});
+    addEventListener('load', () => setTimeout(addText, 1500), {once: true});
   }, () => { $('#count').textContent = 'Search and filters could not load. Reload the page to try again.'; });
 }
 
@@ -307,6 +332,8 @@ if (finder) {
     try {
       const guides = await loadLibrary();
       query.oninput = () => show(guides);
+      show(guides);
+      await loadText();
       show(guides);
     } catch {
       list.replaceChildren(element('li', {className: 'none'}, 'Search could not load. Reload the page to try again.'));
