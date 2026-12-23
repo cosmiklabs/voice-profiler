@@ -164,7 +164,11 @@ function onShortcut(open) {
 
 const form = $('#library');
 if (form) {
+  const PER_PAGE = 24;   // library.css hides the cards after this many until the script is ready
   const cards = $('.cards');
+  const results = $('.results');
+  const pager = $('.pager');
+  let page = 1;
   const items = new Map($$('.card').map(card => [card.dataset.slug, card]));
   const facets = $$('.filters input');
   const query = form.elements.q;
@@ -188,18 +192,50 @@ if (form) {
     query.value = address.get('q') ?? '';
     sort.value = address.get('sort') ?? 'name';
     if (!sort.value) sort.value = 'name';
+    page = Math.max(1, Number.parseInt(address.get('page')) || 1);
     for (const input of facets) {
       input.checked = input.value ? address.getAll(input.name).includes(input.value) : !address.has(input.name);
     }
   }
 
-  function writeAddress() {
+  function addressOf(page) {
     const address = new URLSearchParams();
     if (query.value.trim()) address.set('q', query.value.trim());
     for (const name of ['type', 'industry', 'trait']) chosen(name).forEach(value => address.append(name, value));
     if (sort.value !== 'name') address.set('sort', sort.value);
-    // A page opened from disk may not be allowed to change its address.
-    try { history.replaceState(null, '', address.size ? `?${address}` : location.pathname); } catch {}
+    if (page > 1) address.set('page', page);
+    return address.size ? `?${address}` : location.pathname;
+  }
+
+  // A page opened from disk may not be allowed to change its address.
+  function writeAddress(method = 'replaceState') {
+    try { history[method](null, '', addressOf(page)); } catch {}
+  }
+
+  function showPager(at, pages, guides) {
+    const link = (to, text, properties = {}) => element('a', {
+      ...(to >= 1 && to <= pages ? {href: addressOf(to)} : {role: 'link', ariaDisabled: true}), ...properties,
+      onclick: event => {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || !event.currentTarget.href) return;
+        event.preventDefault();
+        if (to === at) return;
+        page = to;
+        writeAddress('pushState');
+        update(guides);
+        results.focus({preventScroll: true});
+        results.scrollIntoView({behavior: 'instant'});
+      },
+    }, text);
+    // The first page, the last, and those beside this one. A gap of one page shows that page.
+    const near = Array.from({length: pages}, (_, i) => i + 1).filter(n =>
+      n === 1 || n === pages || Math.abs(n - at) < 2 || (n === 2 && at === 4) || (n === pages - 1 && at === pages - 3));
+    const numbers = near.flatMap((n, i) => [
+      ...(i && n - near[i - 1] > 1 ? [element('span', {}, '…')] : []),
+      link(n, n, {ariaLabel: `Page ${n}`, ariaCurrent: n === at ? 'page' : null}),
+    ]);
+    pager.hidden = pages < 2;
+    pager.replaceChildren(link(at - 1, 'Previous'), element('div', {className: 'numbers'}, ...numbers),
+                          element('span', {className: 'position'}, `${at} of ${pages}`), link(at + 1, 'Next'));
   }
 
   function update(guides) {
@@ -221,7 +257,10 @@ if (form) {
     const named = guide => terms.length && sort.value === 'name' && terms.every(term => guide.name.includes(term));
     shown.sort((a, b) => named(b) - named(a) || order(sort.value)(a, b) || a.name.localeCompare(b.name));
     for (const card of items.values()) card.hidden = true;
-    for (const guide of shown) {
+    const pages = Math.max(1, Math.ceil(shown.length / PER_PAGE));
+    // Results can grow when the full text arrives, so the page asked for is kept.
+    const at = Math.min(page, pages);
+    for (const guide of shown.slice((at - 1) * PER_PAGE, at * PER_PAGE)) {
       const card = items.get(guide.slug);
       const passage = terms.length ? findPassage(guide, terms) : null;
       const match = $('.match', card);
@@ -231,6 +270,8 @@ if (form) {
       card.hidden = false;
       cards.append(card);
     }
+    cards.classList.add('ready');
+    showPager(at, pages, guides);
 
     // Count what each choice would leave, so a dead end is visible before it is chosen.
     for (const input of facets) {
@@ -242,8 +283,8 @@ if (form) {
     }
 
     const active = facets.filter(input => input.checked && input.value);
-    $('#count').textContent = shown.length === guides.length ? `${guides.length} guides`
-      : `${shown.length} of ${guides.length} guides`;
+    $('#count').textContent = (shown.length === guides.length ? `${guides.length} guides`
+      : `${shown.length} of ${guides.length} guides`) + (pages > 1 ? `, page ${at} of ${pages}` : '');
     $('#active').replaceChildren(...active.map(input => element('button', {
       type: 'button', ariaLabel: `Remove filter: ${input.value}`,
       onclick: () => {
@@ -290,8 +331,9 @@ if (form) {
 
   readAddress();
   loadLibrary().then(guides => {
-    change = () => { writeAddress(); update(guides); };
-    query.addEventListener('input', () => { writeAddress(); update(guides); });
+    change = () => { page = 1; writeAddress(); update(guides); };
+    query.addEventListener('input', () => change());
+    addEventListener('popstate', () => { readAddress(); update(guides); });
     form.addEventListener('change', event => { if (event.target !== query) change(); });
     update(guides);
     const addText = () => loadText().then(() => { if (query.value.trim()) update(guides); },
@@ -299,7 +341,10 @@ if (form) {
     if (query.value.trim()) addText();
     query.addEventListener('focus', addText, {once: true});
     addEventListener('load', () => setTimeout(addText, 1500), {once: true});
-  }, () => { $('#count').textContent = 'Search and filters could not load. Reload the page to try again.'; });
+  }, () => {
+    cards.classList.add('ready');
+    $('#count').textContent = 'Search and filters could not load. Reload the page to try again.';
+  });
 }
 
 /* Guide finder */
