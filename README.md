@@ -6,7 +6,7 @@ Turn a brand's public web pages into a practical guide to how it writes, then se
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="screenshots/library-dark.png">
-  <img alt="The voice library: a search box, sorting and filters beside cards for Airbnb, Anker, Apple and other brands. Each card has a short cited quote and four levels, such as playful and technical" src="screenshots/library-light.png">
+  <img alt="The voice library: a search box, sorting and filters beside cards for 1Password, 37signals, Adobe and other brands. Each card has a short cited quote and four levels, such as playful and technical" src="screenshots/library-light.png">
 </picture>
 
 Each guide covers the audience, sentence rhythm, vocabulary, tone, and rules for writing in that style. Every quote links to its source page and shows the date it was read. Each guide also has worked examples written for illustration. Paste one into a prompt when you want a writing assistant to work in a particular register.
