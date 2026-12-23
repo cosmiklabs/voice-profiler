@@ -9,8 +9,12 @@ from protego import Protego
 
 AGENT = "VoiceProfiler"
 PROJECT_URL = "https://github.com/cosmiklabs/voice-profiler"
-LIMIT = 2_000_000
+LIMIT = 6_000_000
 PAGE_LIMIT = 10_000   # characters of readable text kept from one page
+# Pages worth reading for a brand's voice, and ones on the same paths that aren't.
+FOLLOW = re.compile(r"about|story|mission|innovation|purpose|values|heritage|who-we-are|what-we-do|our-company|why-")
+SKIP = re.compile(r"legal|privacy|terms|cookie|patent|leader|board|governance|investor|career|jobs|contact|location"
+                  r"|locale|office|supplier|accessibility|sitemap|login|\.pdf$")
 BLOCKS = ["h1", "h2", "h3", "h4", "p", "li", "blockquote"]
 
 
@@ -110,13 +114,13 @@ class Crawler:
         for a in soup.select("a[href]"):
             target = urldefrag(urljoin(url, a["href"]))[0]
             path = urlsplit(target).path.lower()
-            if urlsplit(target).netloc == urlsplit(url).netloc and any(
-                word in path for word in ("about", "story", "mission", "innovation", "purpose")
-            ):
+            if urlsplit(target).netloc == urlsplit(url).netloc and FOLLOW.search(path) and not SKIP.search(path):
                 links.append(target)
+        links.sort(key=len)   # /about before /about/some-programme
+        language = (soup.html or {}).get("lang") or "en"
         for element in soup.select('script,style,template,nav,footer,header,form,noscript,svg,[hidden],[role="navigation"],[role="contentinfo"],[aria-label*="cookie" i]'):
             element.decompose()
-        return url, outline(soup.select_one("main, [role=main], article") or soup.body or soup), links
+        return url, outline(soup.select_one("main, [role=main], article") or soup.body or soup), links, language
 
 
 def collect(urls, discover):
@@ -131,11 +135,16 @@ def collect(urls, discover):
         visited.add(url)
         print(f"Reading {url}", file=sys.stderr)
         try:
-            final, content, links = crawler.page(url)
+            final, content, links, language = crawler.page(url)
             visited.add(final)
+            if discover and not language.lower().startswith("en"):
+                print(f"Skipping page in another language: {language}", file=sys.stderr)
+                continue
             if discover:
                 queue.extend(links)
-            if len(content) >= 100:
+            if content in pages.values():
+                print("Skipping page with the same text as another", file=sys.stderr)
+            elif len(content) >= 100:
                 pages[final] = content
             else:
                 print("Skipping page with too little readable text", file=sys.stderr)

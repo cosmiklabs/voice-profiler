@@ -68,7 +68,16 @@ Or call the CLI directly:
 .venv/bin/voice-profiler build
 ```
 
-Without `--urls`, it starts at `https://www.<brand>.com` and follows a few "about" and "story" pages on the same site. Check that this is the right company, or pass its official pages yourself. Pass `--model` to choose a Claude model (default: `opus`). Each new guide counts toward your Claude usage limits, and a corrected draft counts twice.
+Without `--urls`, it starts at `https://www.<brand>.com` and follows a few "about" and "story" pages on the same site. Check that this is the right company, or pass its official pages yourself. Pass `--model` to choose a Claude model (default: `opus`) and `--effort` to choose how much work it puts in (default: `high`). Each new guide counts toward your Claude usage limits, and a corrected draft counts twice.
+
+To write guides for many brands, list them in `brands.txt`, one `Brand | URL URL` per line:
+
+```sh
+.venv/bin/voice-profiler batch --read-only   # read the pages first, without using Claude
+.venv/bin/voice-profiler batch               # write a guide for each brand that has none
+```
+
+You can stop `batch` and run it again: it reuses the pages it has read and skips finished guides. It stops when you reach your Claude usage limit, so it does not run on into paid extra usage. Pass `--jobs` to choose how many guides it writes at once (default: 6). Brands whose sites refuse crawlers or need JavaScript are reported and left out.
 
 `generate` prints the path of the guide to standard output and progress to standard error, so you can use it in scripts.
 
@@ -78,6 +87,7 @@ Without `--urls`, it starts at `https://www.<brand>.com` and follows a few "abou
 | --- | --- |
 | `profiles/<brand>/profile.md` | The voice guide |
 | `profiles/<brand>/sources.json` | Source URLs, date and model |
+| `brands.txt` | Brands and starting pages for `batch` |
 | `prompts/create-profile.md` | Instructions given to Claude |
 | `voice_profiler/` | Crawler, Claude call, citation checks and site builder |
 | `voice_profiler/assets/` | The site's stylesheet, script, icon and font |

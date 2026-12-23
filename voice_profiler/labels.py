@@ -1,7 +1,9 @@
 """The labels that sort and filter the library. Each guide keeps its own in its front matter."""
 
 INDUSTRIES = ("Devices", "Connected hardware", "Tools and instruments", "Software", "Retail",
-              "Travel and transport", "Services", "Other")
+              "Fashion and sportswear", "Beauty and personal care", "Food and drink", "Home and furniture",
+              "Toys and games", "Media and entertainment", "Cars and motorcycles", "Travel and transport",
+              "Finance", "Health", "Services", "Other")
 TYPES = ("Marketing", "Docs and support")
 TRAITS = ("Aspirational", "Calm", "Candid", "Confident", "Plain-spoken", "Playful",
           "Precise", "Procedural", "Punchy", "Reassuring", "Technical", "Warm")

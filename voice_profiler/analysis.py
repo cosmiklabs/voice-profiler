@@ -1,5 +1,6 @@
 import json
 import subprocess
+import sys
 import tempfile
 
 from .citations import cite, problems, sources_section
@@ -41,9 +42,25 @@ SCHEMA = record({
 })
 
 
+class UsageLimit(RuntimeError):
+    """The plan's limit is reached, or Claude Code has started to use paid extra usage."""
+
+
 def claude(args, cwd, prompt=None):
     result = subprocess.run(["claude", *args], cwd=cwd, input=prompt or "",
-                            text=True, capture_output=True, timeout=600)
+                            text=True, capture_output=True, timeout=1800)
+    if "stream-json" in args:
+        events = [json.loads(line) for line in result.stdout.splitlines() if line.startswith("{")]
+        for event in events:
+            limit = event.get("rate_limit_info", {})
+            if limit.get("status") == "rejected" or limit.get("isUsingOverage"):
+                raise UsageLimit("Your Claude usage limit is reached. Run the same command again after it resets.")
+            if limit.get("utilization"):
+                print(f"Claude usage: {limit['utilization']:.0%} of the {limit['rateLimitType'].replace('_', '-')} limit",
+                      file=sys.stderr)
+        final = next((event for event in events if event.get("type") == "result"), None)
+        if final:
+            return final
     if result.returncode:
         raise ValueError((result.stderr or result.stdout or "Claude Code failed").strip()[:1500])
     return json.loads(result.stdout)
@@ -56,14 +73,14 @@ def check_login(cwd):
         raise ValueError("Select your subscription with 'claude auth login' and clear API billing overrides.")
 
 
-def analyze(brand, pages, model, prompt_path, correction=None):
+def analyze(brand, pages, model, effort, prompt_path, correction=None):
     with tempfile.TemporaryDirectory() as cwd:
         check_login(cwd)
         prompt = prompt_path.read_text() + "\n" + json.dumps({
             "brand": brand, "pages": [{"url": url, "text": text} for url, text in pages.items()],
             **(correction or {})
         }, ensure_ascii=False)
-        result = claude(["-p", "--model", model, "--output-format", "json",
+        result = claude(["-p", "--model", model, "--effort", effort, "--output-format", "stream-json", "--verbose",
                          "--json-schema", json.dumps(SCHEMA), "--tools", "",
                          "--strict-mcp-config", "--setting-sources", "", "--disable-slash-commands",
                          "--no-session-persistence"], cwd, prompt)
@@ -108,11 +125,11 @@ def markdown(data, record, pages):
     return "---\n" + front + "\n---\n\n" + "\n\n".join(sections) + "\n\n" + sources_section(record)
 
 
-def write_guide(brand, pages, record, prompt_path):
+def write_guide(brand, pages, record, prompt_path, effort):
     """Return a guide and its remaining problems. Claude gets one chance to correct a rejected draft."""
     correction = None
     for _ in range(2):
-        data = analyze(brand, pages, record["model"], prompt_path, correction)
+        data = {**analyze(brand, pages, record["model"], effort, prompt_path, correction), "brand": brand}
         text = markdown(data, record, pages)
         excerpts = [" ".join(item["text"].split()) for item in data["excerpts"]]
         found = [f'the excerpt "{quote[:80]}" is longer than 12 words' for quote in excerpts
